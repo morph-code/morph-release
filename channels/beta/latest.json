@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.4",
-  "notes": "Morph v0.1.0-beta.4 (build 4, macOS arm64)\n",
+  "version": "0.1.0-beta.5",
+  "notes": "### 更新内容\n\n- **修复切会话后进行中进度闪烁消失**：切换会话再切回时保留外部 Harness / 云端 Bot 的实时执行进度与计时，不再出现短暂空白或重新计时。\n- **支持空间更新提案卡片（`space_update_draft`）**：Bot 修改已有空间（含关联群聊、简介与名称）不再误触发创建冲突，可直接在对话内预览、调整并一键批准生效。\n- **空间页直接关联/切换群聊**：空间工作台页头新增关联群聊快捷选择器，支持直接绑定未关联群聊、切换或解除关联。\n- **外部节点密钥回填闭环**：外部 Harness 发起密钥申请并获用户提交后，可经由托管渠道与环境安全消费，无需明文落盘。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.4/Morph-0.1.0-beta.4-macos-aarch64.tar.gz",
-      "sha256": "fb2e994c82f018e3a7909119335a4c1c78e91601b03c9d602b4c3fc06b14c6eb",
-      "size": 40962673
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.5/Morph-0.1.0-beta.5-macos-aarch64.tar.gz",
+      "sha256": "b302c3f96acdcfb638ff2989e1db1d19ea0825b9fb0dac9c0168c1f7648cd87b",
+      "size": 40964603
     }
   }
 }
