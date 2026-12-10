@@ -1,10 +1,26 @@
 # Morph Releases
 
-Official desktop app releases for **Morph**.
+Official desktop app and standalone `morph-computerd` daemon releases for **Morph**.
 
-> All installable binaries (`.dmg`, `.zip`) and checksums (`SHA256SUMS.txt`) are published under [**GitHub Releases**](https://github.com/morph-code/morph-release/releases).
+> All installable binaries (`.dmg`, `.zip`, `morph-computerd-*.tar.gz`) and checksums (`SHA256SUMS.txt`) are published under [**GitHub Releases**](https://github.com/morph-code/morph-release/releases).
 
-## macOS (Apple Silicon) Beta Installation
+## Headless Linux / macOS Server (`morph-computerd`)
+
+Install the standalone `morph-computerd` daemon (static musl binaries on Linux `x86_64` / `aarch64`, native `aarch64` on macOS) with SHA-256 verification:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/morph-code/morph-release/main/install-computerd.sh | sh
+```
+
+Optional flags:
+
+- Pin a specific version: `... | sh -s -- --version 0.1.0-beta.8`
+- Install to a custom directory: `... | sh -s -- --dir /usr/local/bin`
+- Direct archive download: grab `morph-computerd-<version>-<linux-x86_64|linux-aarch64|macos-aarch64>.tar.gz` from [Releases](https://github.com/morph-code/morph-release/releases).
+
+After installing, open Morph → **Computers** → **Connect another computer** and run the generated `morph-computerd connect` command on your server.
+
+## macOS (Apple Silicon) Desktop Beta Installation
 
 1. Download `Morph-<version>-macos-arm64.dmg` (or `.zip`) from the [Releases](https://github.com/morph-code/morph-release/releases) page.
 2. Open the DMG and drag `Morph.app` into `/Applications`.
