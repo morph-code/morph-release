@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.6",
-  "notes": "## Morph 0.1.0-beta.6\n\n### 修复与体验改进\n- **单聊运行中一键停止 & 修正 Home 误判**：\n  - 在 1:1 助手单聊输入栏新增在途运行「停止」按钮，直接通过 `turn.interrupt` 中断当前在途回合；后端收到 `runtime.interrupt.ack` 后同步清零在途状态并立即收口实时进度条。\n  - 修复对话侧栏将助手 Home 会话误判为临时内联任务并导致点击「停止」报错 `not_found` 的问题。\n- **Home 跨 Scope 核实子任务与 Worker 详细执行动作**：\n  - 外部 Harness `$.session.history` 支持跨 Scope 读取同一助手名下的 Task / Worker 历史与步骤级执行轨迹（`session_id` 支持 UUID 与 `T-N` 短编号，`view=\"activity\"` 返回实时进展与近期归档步骤，支持凭 `trace_blob_ref` 下钻单回合动作；跨助手与叶子 Subagent 严格保持权限隔离）。\n- **助手工作区概览补齐 Morph 群聊清单**：\n  - `$.workspace.overview` 新增 `groups` 字段，列出调用方助手所属的未归档 Morph 群聊（`conversation_id`、`title`、`description`、`member_bot_ids`，严格隔离私聊与非成员群），避免助手跨渠道误寻群聊。\n- **统一任务创建与操作者归属**：\n  - 修复 Bot 通过工具修改任务属性、指派、依赖及父任务切空间级联子任务时，时间线动态被误记为人类操作者的问题。\n  - 统一看板任务创建语义：不再因填写 `description` 自动自指派或自动启动，默认保持 `todo`，仅在显式 `status=\"in_progress\"`、用户 `@mention` 派发、认领/指派或 Trigger 触发时启动；同步更新内置 `morph-computerd` 的 `morph task` CLI（新增 `--bot` / `--status` 与 `T-N` 支持）。\n- **修复休眠唤醒后的云端电脑销毁失败**：\n  - 托管 E2B 云端电脑销毁校验改为核对不可变身份（`template`、`envd_version`、`envd_token`），不再因休眠唤醒刷新 `startedAt` 误报 `stale_resource` 卡死在「销毁中」。\n",
+  "version": "0.1.0-beta.7",
+  "notes": "## v0.1.0-beta.7\n\n- **群聊实时进度与后台对话严格隔离**：修复切入群聊后显示成员助手私聊内联会话、私聊任务与私聊子代理进度的问题；服务端 `ConvActivity` 改为按统一时间线权威入站来源归属绑定，前端群聊 `(i)` 浮层与绿点仅展示归属或关联本群的任务与子代理。\n- **Morph 工作区通讯录自动注入（内置 `morph-computerd` 同步更新）**：外部第一方 Harness 与云端助手 Home 会话首轮自动获得同事助手实时名称、ID 与已加入 Morph 群聊清单（按摘要与会话周期零字节去重，保持 KV 缓存前缀稳定），同时修复云端助手改名后旧名残留问题，避免助手误去外部钉钉查找同事与群聊。\n- 升级后如本地电脑在线，后台 `morph-computerd` 将在空闲时自动平滑重启至最新版。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.6/Morph-0.1.0-beta.6-macos-aarch64.tar.gz",
-      "sha256": "11cf752d0cf197fbbceebf15254cd73b07eaee14d2b47c8909853c8f52fa3344",
-      "size": 40966684
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.7/Morph-0.1.0-beta.7-macos-aarch64.tar.gz",
+      "sha256": "2113bf452b19fd25c46e3318b0cd158a703469a84167c7c7a155a3c7a5e1b7b4",
+      "size": 40985284
     }
   }
 }
