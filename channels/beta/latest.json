@@ -3,10 +3,10 @@
   "version": "0.1.0-beta.3",
   "notes": "Morph v0.1.0-beta.3 (build 3, macOS arm64)\n",
   "platforms": {
-    "macos-arm64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.3/Morph-0.1.0-beta.3-macos-arm64.zip",
-      "sha256": "77bdb05fa166aac2b1b13ddcd9edd20e563ca7965366828a801e6afcc2a78d9c",
-      "size": 41023193
+    "macos-aarch64": {
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.3/Morph-0.1.0-beta.3-macos-aarch64.tar.gz",
+      "sha256": "bae65d7d763fd63af3b2439645c8721d6985b3e9977dfebc19e0ffef692623cf",
+      "size": 40961933
     }
   }
 }
