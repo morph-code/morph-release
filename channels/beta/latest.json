@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.7",
-  "notes": "## v0.1.0-beta.7\n\n- **群聊实时进度与后台对话严格隔离**：修复切入群聊后显示成员助手私聊内联会话、私聊任务与私聊子代理进度的问题；服务端 `ConvActivity` 改为按统一时间线权威入站来源归属绑定，前端群聊 `(i)` 浮层与绿点仅展示归属或关联本群的任务与子代理。\n- **Morph 工作区通讯录自动注入（内置 `morph-computerd` 同步更新）**：外部第一方 Harness 与云端助手 Home 会话首轮自动获得同事助手实时名称、ID 与已加入 Morph 群聊清单（按摘要与会话周期零字节去重，保持 KV 缓存前缀稳定），同时修复云端助手改名后旧名残留问题，避免助手误去外部钉钉查找同事与群聊。\n- 升级后如本地电脑在线，后台 `morph-computerd` 将在空闲时自动平滑重启至最新版。\n",
+  "version": "0.1.0-beta.8",
+  "notes": "## Morph v0.1.0-beta.8\n\n### 核心改进与修复\n\n1. **外部 Subagent 正文回传与防重放（内置 `morph-computerd` 同步升级）**\n   - 外部第一方 Harness（Claude Code / Codex / Antigravity）在 Subagent 作用域下自动收集完整助手正文并在回合结束随 `turn_end` 回传，不再丢正文；失败回合优先保留错误诊断并附带部分输出。\n   - 推进 Subagent 已答复水位，彻底消除重连后反复重放已完成 Subagent 回合。\n2. **Task 产物上传与 `morph history` / `$.worker.read` 补齐**\n   - 外部 Task 内 `morph upload` 自动绑定 Task custody，产物立即展示在任务 `artifact_ids` 中。\n   - `morph history` 新增 `--session <uuid|T-N>` 与 `--view <messages|activity>`，外部 Task Worker 的 `$.worker.read` 同步返回最新助手回复 `last_reply`。\n3. **群聊协调器与任务督工防干扰**\n   - 群聊在途期间新到人类消息不再被吞，最后在途 Bot 收尾后自动补评。\n   - 督工 Trigger 严格按终态 `done` 优先于 `needs_you`，人类手动标 `done` 跳过自动督工唤醒，陈旧 `task.needs_you` 在状态变更及投递前双层过滤。\n4. **工作区治理工具与卡片展示补齐**\n   - 新增 `$.bot.read`、`$.workspace.cancel_draft` 与 `$.workspace.update_group_draft`，客户端内联 Action Card 完整支持「修改群聊」预览、微调弹窗、回执跳转与「已撤回草稿」静默态展示。\n   - 过程摘要过滤纯环境探针命令，补齐目标文件名与按可见步骤推导的真实耗时。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.7/Morph-0.1.0-beta.7-macos-aarch64.tar.gz",
-      "sha256": "2113bf452b19fd25c46e3318b0cd158a703469a84167c7c7a155a3c7a5e1b7b4",
-      "size": 40985284
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.8/Morph-0.1.0-beta.8-macos-aarch64.tar.gz",
+      "sha256": "38449b30b7b6ba4749a584e3a818e826ef9cc9be1ab75c3ae1b0806e24285d9e",
+      "size": 40987770
     }
   }
 }
