@@ -245,4 +245,9 @@ case ":${PATH:-}:" in
 esac
 
 echo ""
-echo "Next step: open Morph -> Computers -> 'Connect another computer' and run the generated connect command."
+SYSTEM_SERVICE_JSON="${MORPH_SYSTEM_SERVICE_JSON:-/var/lib/morph-computerd/service.json}"
+if [ -f "${HOME:-}/.morph/computerd/service.json" ] || [ -f "${SYSTEM_SERVICE_JSON}" ]; then
+  echo "Existing service detected; run 'morph-computerd service restart' to apply the updated binary."
+else
+  echo "Run 'morph-computerd service install --help' to register as a background service."
+fi
