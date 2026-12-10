@@ -14,11 +14,11 @@ curl -fsSL https://raw.githubusercontent.com/morph-code/morph-release/main/insta
 
 Optional flags:
 
-- Pin a specific version: `... | sh -s -- --version 0.1.0-beta.8`
+- Pin a specific version: `... | sh -s -- --version 0.1.0-beta.9`
 - Install to a custom directory: `... | sh -s -- --dir /usr/local/bin`
 - Direct archive download: grab `morph-computerd-<version>-<linux-x86_64|linux-aarch64|macos-aarch64>.tar.gz` from [Releases](https://github.com/morph-code/morph-release/releases).
 
-After installing, open Morph → **Computers** → **Connect another computer** and run the generated `morph-computerd connect` command on your server.
+After installing, open Morph → **Computers** → **Connect another computer** and run the generated `morph-computerd service install` command on your server to register and start the background daemon (`morph-computerd service status`, `logs`, `restart`, `uninstall`).
 
 ## macOS (Apple Silicon) Desktop Beta Installation
 
