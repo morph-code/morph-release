@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.15",
-  "notes": "## Morph macOS v0.1.0-beta.15\n\n### 改进\n- **桌面端左侧边栏自由调宽**：支持拖拽调节左侧边栏宽度（`220px–400px`，默认 `248px`），跨重启自动记住用户宽度偏好，收起至 `56px` 后展开自动恢复上次宽度。\n- **静默无缝分栏与顶部导航自适应**：常态保持悬浮圆角主画布无硬边接缝，悬停/拖拽时柔和显现抓手；顶部 5 图标导航栏随宽度等宽自适应，未读与离线提醒角标紧贴图标零偏移。\n",
+  "version": "0.1.0-beta.16",
+  "notes": "## Morph macOS v0.1.0-beta.16\n\n### 改进\n- **窄窗自动缩回左右侧边栏（全站 5 页统一）**：桌面窗口最小尺寸放宽至 `480×520`；`< 980px` 自动缩回对话 / 任务 / 空间 / 资料库 / 电脑的停靠右侧栏（主动点击改以右侧浮层抽屉打开），`< 780px` 自动彻底隐藏左侧边栏仅留主区域（点击顶部 `[◧]` 以左侧浮层抽屉呼出），拉宽窗口后无损自动恢复。\n- **极简折叠顶栏**：移除折叠态与窄窗态顶部标题栏多余的品牌标与历史前后箭头，仅保留交通灯与 `[◧]` 开关。\n- **设置中心去重**：移除与左侧边栏重复的「助手」和与收件箱重复的「授权与审批」，收口为「通用 / 模型 / 集成 / 开发者选项」4 项。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.15/Morph-0.1.0-beta.15-macos-aarch64.tar.gz",
-      "sha256": "0ea7f418deb46ac236b93673f2fba7c621d55e1702fae09eda0247624dbe598e",
-      "size": 41130241
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.16/Morph-0.1.0-beta.16-macos-aarch64.tar.gz",
+      "sha256": "4b95ad70e01dec635af3da427fba47749f2d708cb384da85e5aec369a7d474dc",
+      "size": 41129909
     }
   }
 }
