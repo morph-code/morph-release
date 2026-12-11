@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.9",
-  "notes": "- 新增跨平台独立后台服务管理 `morph-computerd service`（`install` / `status` / `start` / `stop` / `restart` / `uninstall` / `logs`），自动适配 Linux `systemd`（系统级/用户级）、Alpine `OpenRC`、`SysVinit`、容器/无 init 环境 `standalone` 监督器与 macOS `launchd`。\n- 「电脑 → 连接另一台电脑」接入命令默认升级为 `morph-computerd service install` 常驻模式，一键安装脚本升级时自动提示 `morph-computerd service restart`。\n- 统一群聊/拓扑 `host` 与 `envs` 正交语义并优化单行设备标签渲染；内置最新 `morph-computerd`。\n",
+  "version": "0.1.0-beta.10",
+  "notes": "### 本次更新（v0.1.0-beta.10）\n\n- **跨平台液态玻璃材质升级**：macOS 26+ 原生启用 Apple `NSGlassEffectView` 液态玻璃（悬浮输入栏、悬浮胶囊与弹层），外框侧边栏启用单层通透系统毛玻璃 `backdrop=\"sidebar\"`，并在全平台保持分级降级一致体验。\n- **纯净中性色板与可定制主强调色**：重构浅色纯白 / 深色深曜石炭黑中性色阶（去除灰绿偏色），默认保留松石绿主强调色并在「设置 → 通用 → 外观」新增 6 组双模强调色预设实时切换。\n- **主界面视觉精修与降噪**：\n  - 统一中栏与右栏 `44px` 页头分割线、收口侧栏底部内缩发丝线与顶部 5 入口胶囊槽；\n  - 1:1 私聊隐藏本人气泡上方冗余姓名与头像（群聊保留实名与头像），优化引用左竖引线与 Markdown 代码块/表格排版；\n  - 统一透明角色头像 `32×32` 光学居中安全框，收敛右侧预览与资料库顶栏低频操作进「更多」菜单，提升主发送钮高对比度与模型标题可读性。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.9/Morph-0.1.0-beta.9-macos-aarch64.tar.gz",
-      "sha256": "25c232fdf5d2a95c80076f8150c01b6012f4f5a0040bc7d160c23e912a0b9b03",
-      "size": 41087891
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.10/Morph-0.1.0-beta.10-macos-aarch64.tar.gz",
+      "sha256": "e298b32eb78f9c1d8d7dfe41483628347805501bee707c7155993fdede8f08d3",
+      "size": 41101588
     }
   }
 }
