@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.13",
-  "notes": "## v0.1.0-beta.13\n\n- **阅读排版全面升级（参考 T3 Code）**：放宽正文行高至 `24px`（`leading-6`）、编辑流段距 `12px`、列表项距 `8px`、阅读列宽 `700px → 768px`、围栏代码 `13px/21px` 并消除非折行代码块双重内边距，同步放宽用户气泡内边距、消息轮次间距及右侧群聊/助手详情多行说明行高。\n- **三档正文缩放预设**：设置 → 外观新增「正文缩放」（`紧凑` / `标准` / `宽松`），本地持久化并实时联动消息正文与富文本编辑器。\n- **融合发送与停止主动作圆钮 + `Esc` 快捷中断**：主对话与任务输入栏合并为同一枚圆形主按钮——运行中且草稿为空呈珊瑚红停止圆钮（桌面端支持无冲突按 `Esc` 中断），输入内容后原地切换为高对比 `corner-up-right` 插话发送钮。\n- **清爽对齐的行内 `@mention`**：移除静息态灰底杂乱框，改用跟随主题强调色的 `primary` 文本与图标，拉宽连续 `@` 间距，并以 CoreText `align-baseline` 零误差锁定中文基线。\n",
+  "version": "0.1.0-beta.14",
+  "notes": "## Morph v0.1.0-beta.14\n\n### 稳定性与异常恢复\n- **端到端透出助手未响应与运行异常**：单聊输入框上方新增克制的异常提示条，群聊右侧「群内助手状态」同步展示在线成员故障徽标与详情，不再出现静默无声。\n- **10 次上限指数退避重试**：内置 `morph-computerd` 对可偶发恢复故障（网络抖动、进程退出、空响应）自动在原会话内执行至多 10 次退避重试（保留 KV 缓存），耗尽后再提示错误；用户中断、切换或发新消息时即时取消。\n- **无损一键恢复**：单聊异常条提供「重试」（保留原会话）与「重建会话重试」（带 `MEMORY.md` 与历史摘要无损重建，并从 `answered_seq` 原样重放全部未回复消息，不丢消息）。\n- **修复任务 `silent_turn_end` 竞态误判与恢复不消红条**：审批/追问恰好落在 `task_post` 与 `turn_end` 之间时不再误报阻塞；补齐 `silent_turn_end` 中文文案。\n- **修复对话底部陈旧英文等待条**：后台操作完成后事件驱动自动刷新等待条，并将内部系统等待文案转译为面向用户的中文。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.13/Morph-0.1.0-beta.13-macos-aarch64.tar.gz",
-      "sha256": "a02175241484ea20595a8675778f123e7afb44c70aea675870c7665282fc1605",
-      "size": 41106537
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.14/Morph-0.1.0-beta.14-macos-aarch64.tar.gz",
+      "sha256": "eb5df6cae5315919ff4871d5e99205bd012fdd8f39d07ed877b49ac1a2d4c67f",
+      "size": 41129737
     }
   }
 }
