@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.14",
-  "notes": "## Morph v0.1.0-beta.14\n\n### 稳定性与异常恢复\n- **端到端透出助手未响应与运行异常**：单聊输入框上方新增克制的异常提示条，群聊右侧「群内助手状态」同步展示在线成员故障徽标与详情，不再出现静默无声。\n- **10 次上限指数退避重试**：内置 `morph-computerd` 对可偶发恢复故障（网络抖动、进程退出、空响应）自动在原会话内执行至多 10 次退避重试（保留 KV 缓存），耗尽后再提示错误；用户中断、切换或发新消息时即时取消。\n- **无损一键恢复**：单聊异常条提供「重试」（保留原会话）与「重建会话重试」（带 `MEMORY.md` 与历史摘要无损重建，并从 `answered_seq` 原样重放全部未回复消息，不丢消息）。\n- **修复任务 `silent_turn_end` 竞态误判与恢复不消红条**：审批/追问恰好落在 `task_post` 与 `turn_end` 之间时不再误报阻塞；补齐 `silent_turn_end` 中文文案。\n- **修复对话底部陈旧英文等待条**：后台操作完成后事件驱动自动刷新等待条，并将内部系统等待文案转译为面向用户的中文。\n",
+  "version": "0.1.0-beta.15",
+  "notes": "## Morph macOS v0.1.0-beta.15\n\n### 改进\n- **桌面端左侧边栏自由调宽**：支持拖拽调节左侧边栏宽度（`220px–400px`，默认 `248px`），跨重启自动记住用户宽度偏好，收起至 `56px` 后展开自动恢复上次宽度。\n- **静默无缝分栏与顶部导航自适应**：常态保持悬浮圆角主画布无硬边接缝，悬停/拖拽时柔和显现抓手；顶部 5 图标导航栏随宽度等宽自适应，未读与离线提醒角标紧贴图标零偏移。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.14/Morph-0.1.0-beta.14-macos-aarch64.tar.gz",
-      "sha256": "eb5df6cae5315919ff4871d5e99205bd012fdd8f39d07ed877b49ac1a2d4c67f",
-      "size": 41129737
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.15/Morph-0.1.0-beta.15-macos-aarch64.tar.gz",
+      "sha256": "0ea7f418deb46ac236b93673f2fba7c621d55e1702fae09eda0247624dbe598e",
+      "size": 41130241
     }
   }
 }
