@@ -14,7 +14,7 @@ curl -fsSL https://raw.githubusercontent.com/morph-code/morph-release/main/insta
 
 Optional flags:
 
-- Pin a specific version: `... | sh -s -- --version 0.1.0-beta.9`
+- Pin a specific version: `... | sh -s -- --version 0.1.0-beta.10`
 - Install to a custom directory: `... | sh -s -- --dir /usr/local/bin`
 - Direct archive download: grab `morph-computerd-<version>-<linux-x86_64|linux-aarch64|macos-aarch64>.tar.gz` from [Releases](https://github.com/morph-code/morph-release/releases).
 
