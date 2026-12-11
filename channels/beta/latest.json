@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.11",
-  "notes": "### 本次更新（v0.1.0-beta.11）\n\n- **群聊 `@所有人` 与 `@设备`**：\n  - 多成员群聊支持 `@所有人` / `@all` 一键唤醒本群全部成员；\n  - 支持在 `@` 选择器中直接提及并插入工作区设备活引用芯片（`<morph:ref to=\"env:...\" />`），点击可直达对应设备详情，绝不误唤醒助手；\n  - 修复群聊连续多次输入 `@` 时回车锁定在首个候选项的 Bug。\n- **macOS 外观与交互精修**：\n  - 同步应用明暗偏好至 macOS `NSApplication.appearance`，彻底修复浅色系统下切换深色模式时筛选条件 `Popover`、`Menu`、`Select` 等浮层液态玻璃发白低对比的问题；\n  - 修复浅色模式对话输入框泛灰无边框问题，恢复纯白锐利发丝边、聚焦边框与连续圆角；\n  - 修复任务页、对话页、空间页与资料库桌面左右分割条拖动无效及任务卡片越过分隔线溢出的问题，并优化窄屏本机窗口下的分栏可拖宽范围。\n",
+  "version": "0.1.0-beta.12",
+  "notes": "## 更新内容（v0.1.0-beta.12）\n\n- **外链直达系统浏览器**：点击对话、任务与文档中的 Markdown 链接（`http:` / `https:` / `mailto:`）直接唤起系统浏览器或邮件客户端，仅在打开失败时回退复制链接；继续拦截非安全协议。\n- **行内站点 Favicon 与尾部 `↗` 兜底**：外部网页链接前置展示目标站点自身 Favicon（直连 `${origin}/favicon.ico`，零第三方代理泄露），加载失败或不可达时自动隐藏空白槽并切换尾部 `↗` 外链微标；使用原生 `align-middle` 与正文精准垂直居中对齐，深色模式附柔和微底板确保纯黑透明图标清晰可读。\n- **浅色模式 Toast 实底修复**：修复浅色模式下 Toast 浮层透出顶栏标题叠字的问题。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.11/Morph-0.1.0-beta.11-macos-aarch64.tar.gz",
-      "sha256": "28dccfd93dd5832b6a49b73aeca69f966d116dc90edabff43dcd441625a27032",
-      "size": 41105245
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.12/Morph-0.1.0-beta.12-macos-aarch64.tar.gz",
+      "sha256": "c64fb99313ea1bf4beb0a996f9eb3e1aa6a00f7707fed6438cb882ba7e640267",
+      "size": 41106154
     }
   }
 }
