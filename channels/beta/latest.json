@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.12",
-  "notes": "## 更新内容（v0.1.0-beta.12）\n\n- **外链直达系统浏览器**：点击对话、任务与文档中的 Markdown 链接（`http:` / `https:` / `mailto:`）直接唤起系统浏览器或邮件客户端，仅在打开失败时回退复制链接；继续拦截非安全协议。\n- **行内站点 Favicon 与尾部 `↗` 兜底**：外部网页链接前置展示目标站点自身 Favicon（直连 `${origin}/favicon.ico`，零第三方代理泄露），加载失败或不可达时自动隐藏空白槽并切换尾部 `↗` 外链微标；使用原生 `align-middle` 与正文精准垂直居中对齐，深色模式附柔和微底板确保纯黑透明图标清晰可读。\n- **浅色模式 Toast 实底修复**：修复浅色模式下 Toast 浮层透出顶栏标题叠字的问题。\n",
+  "version": "0.1.0-beta.13",
+  "notes": "## v0.1.0-beta.13\n\n- **阅读排版全面升级（参考 T3 Code）**：放宽正文行高至 `24px`（`leading-6`）、编辑流段距 `12px`、列表项距 `8px`、阅读列宽 `700px → 768px`、围栏代码 `13px/21px` 并消除非折行代码块双重内边距，同步放宽用户气泡内边距、消息轮次间距及右侧群聊/助手详情多行说明行高。\n- **三档正文缩放预设**：设置 → 外观新增「正文缩放」（`紧凑` / `标准` / `宽松`），本地持久化并实时联动消息正文与富文本编辑器。\n- **融合发送与停止主动作圆钮 + `Esc` 快捷中断**：主对话与任务输入栏合并为同一枚圆形主按钮——运行中且草稿为空呈珊瑚红停止圆钮（桌面端支持无冲突按 `Esc` 中断），输入内容后原地切换为高对比 `corner-up-right` 插话发送钮。\n- **清爽对齐的行内 `@mention`**：移除静息态灰底杂乱框，改用跟随主题强调色的 `primary` 文本与图标，拉宽连续 `@` 间距，并以 CoreText `align-baseline` 零误差锁定中文基线。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.12/Morph-0.1.0-beta.12-macos-aarch64.tar.gz",
-      "sha256": "c64fb99313ea1bf4beb0a996f9eb3e1aa6a00f7707fed6438cb882ba7e640267",
-      "size": 41106154
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.13/Morph-0.1.0-beta.13-macos-aarch64.tar.gz",
+      "sha256": "a02175241484ea20595a8675778f123e7afb44c70aea675870c7665282fc1605",
+      "size": 41106537
     }
   }
 }
