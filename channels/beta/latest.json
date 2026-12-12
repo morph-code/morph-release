@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.20",
-  "notes": "### 本次更新\n\n- **调柔液态玻璃边框强度**：macOS 原生液态玻璃（悬浮输入框、底部状态药丸、侧边栏选中行与消息悬停条）不再叠放多余 CSS 白边与内高光，消除深色模式下的刺眼白框，同时同步调柔跨平台回退玻璃边框。\n- **消除侧边栏点击图标上下跳变**：统一侧边栏及设置导航行在选中与未选中态的盒模型边框宽度，点击切换导航与对话不再出现图标 1–2px 上下位置跳动。\n",
+  "version": "0.1.0-beta.21",
+  "notes": "### 本次更新\n\n- **修正左右侧边栏图标方向**：统一 `panel-left`、`panel-right` 与 `panel-right-close` 为对称圆角矩形图标族，修复左右分隔线方向错误。\n- **补齐左右侧边栏平滑动画**：手动点击开关与缩小窗口自动收起/恢复左右侧边栏均使用 60fps `easeOutCubic` 平滑滑入/滑出过渡，消除瞬闪与原点挤压残影，且不覆写已调宽的侧边栏宽度。\n- **T3 风格 44px 单顶栏对齐与零重复平滑侧栏开关**：消除折叠与窄窗时主对话区上方多余的空白标题条；红绿灯、左侧栏顶栏、主内容页头与右侧栏页头严格共线且左上红绿灯留白对称；左上 `[◧]` 与右上 `[◨]`/`[≡]` 常驻单一锚点并随分栏展开/收起平滑推进避让，彻底消除同屏按钮重复与生硬切换。\n- **修复 macOS 关闭窗口后点击程序坞无法重新打开**：点击红色关闭按钮后应用继续驻留程序坞，点击程序坞图标立即按原窗口位置重建并聚焦主窗口。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.20/Morph-0.1.0-beta.20-macos-aarch64.tar.gz",
-      "sha256": "f7a05fe73ad12bd03c34de7a6e7b93ad26fce264c1e8d9fa5812a68dd7e9cce9",
-      "size": 42540043
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.21/Morph-0.1.0-beta.21-macos-aarch64.tar.gz",
+      "sha256": "c13d1b391cce047f7158f9427d486b07b1da9e9316cfa0f326650c9fd635fd80",
+      "size": 42538927
     }
   }
 }
