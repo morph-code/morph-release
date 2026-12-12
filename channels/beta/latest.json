@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.19",
-  "notes": "### 本次更新\n\n- **修复窗口缩放闪屏**：桌面窗口恢复不透明托底并将外壳中性银灰渐变改为原生同步 `CAGradientLayer` 渲染，同时减少缩放期不必要的布局状态重算，拖拽缩放窗口不再出现侧边栏连续白闪。\n- **修复深浅切换后输入框滞留暗底**：`<GlassSurface>` 材质改为细粒度响应式绑定，从深色模式切回浅色模式后，底部悬浮输入框与液态玻璃胶囊实时刷新为浅色材质。\n- **修复窄窗缩放时右侧栏裁切错位**：聊天、任务、空间、资料库与电脑页的右侧工作栏/详情栏支持随窗口收窄平滑收缩，消除右缘溢出与对齐偏移。\n",
+  "version": "0.1.0-beta.20",
+  "notes": "### 本次更新\n\n- **调柔液态玻璃边框强度**：macOS 原生液态玻璃（悬浮输入框、底部状态药丸、侧边栏选中行与消息悬停条）不再叠放多余 CSS 白边与内高光，消除深色模式下的刺眼白框，同时同步调柔跨平台回退玻璃边框。\n- **消除侧边栏点击图标上下跳变**：统一侧边栏及设置导航行在选中与未选中态的盒模型边框宽度，点击切换导航与对话不再出现图标 1–2px 上下位置跳动。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.19/Morph-0.1.0-beta.19-macos-aarch64.tar.gz",
-      "sha256": "bd53215ff76106e32b2ffcd95823d866df964921921cd8326a195162f0e61001",
-      "size": 42540046
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.20/Morph-0.1.0-beta.20-macos-aarch64.tar.gz",
+      "sha256": "f7a05fe73ad12bd03c34de7a6e7b93ad26fce264c1e8d9fa5812a68dd7e9cce9",
+      "size": 42540043
     }
   }
 }
