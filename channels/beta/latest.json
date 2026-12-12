@@ -1,12 +1,22 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.21",
-  "notes": "### 本次更新\n\n- **修正左右侧边栏图标方向**：统一 `panel-left`、`panel-right` 与 `panel-right-close` 为对称圆角矩形图标族，修复左右分隔线方向错误。\n- **补齐左右侧边栏平滑动画**：手动点击开关与缩小窗口自动收起/恢复左右侧边栏均使用 60fps `easeOutCubic` 平滑滑入/滑出过渡，消除瞬闪与原点挤压残影，且不覆写已调宽的侧边栏宽度。\n- **T3 风格 44px 单顶栏对齐与零重复平滑侧栏开关**：消除折叠与窄窗时主对话区上方多余的空白标题条；红绿灯、左侧栏顶栏、主内容页头与右侧栏页头严格共线且左上红绿灯留白对称；左上 `[◧]` 与右上 `[◨]`/`[≡]` 常驻单一锚点并随分栏展开/收起平滑推进避让，彻底消除同屏按钮重复与生硬切换。\n- **修复 macOS 关闭窗口后点击程序坞无法重新打开**：点击红色关闭按钮后应用继续驻留程序坞，点击程序坞图标立即按原窗口位置重建并聚焦主窗口。\n",
+  "version": "0.1.0-beta.22",
+  "notes": "### 本次更新\n\n- **接入轻量 OTA 代码热更新能力**：内嵌离线 Ed25519 信任根证书并打通应用内热更新下载、验签、10 秒健康试跑与崩溃自动回滚闭环。从 `v0.1.0-beta.22` 起，后续纯界面与交互修复可直接下载约 5–6 MiB 的签名更新包并秒级重启生效，无需重下完整安装包。\n- **支持整包 zstd 二进制差分升级**：为整包发布引入 `--previous` zstd 差分补丁（本版附带 `v0.1.0-beta.21 → v0.1.0-beta.22` 增量补丁），老版本用户升级壳体时自动优先下载更小的差分补丁。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.21/Morph-0.1.0-beta.21-macos-aarch64.tar.gz",
-      "sha256": "c13d1b391cce047f7158f9427d486b07b1da9e9316cfa0f326650c9fd635fd80",
-      "size": 42538927
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.22/Morph-0.1.0-beta.22-macos-aarch64.tar.gz",
+      "sha256": "c14bd2e480194e837fbb3e06ac5950006faa1a7fe75d78c7b46231d001c4ca29",
+      "size": 42540795,
+      "deltas": [
+        {
+          "from": "0.1.0-beta.21",
+          "base": "823cb29aee8e0e9df512890a018cb1d952519cf8fad6ddec858225303a3514bc",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.22/Morph-0.1.0-beta.22-macos-aarch64.from-0.1.0-beta.21.patch",
+          "sha256": "a9b2bfa2ca75dcf6a55c1b570d87496e7735dee3dd7f1ebc008e816f69db1ea6",
+          "size": 301217,
+          "result": "cf29d1af5efb9db0140b0e3d18187f6488827dad690759ad093cdcd90391778d"
+        }
+      ]
     }
   }
 }
