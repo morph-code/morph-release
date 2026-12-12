@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.18",
-  "notes": "### 本次更新\n\n- **Liquid Glass 视觉体系**：窗口外壳改固定银灰底 + 克制玻璃分级（Apple 原生玻璃，旧系统与其它平台自研折射透镜回退），同心圆角阶梯刷新，选中行、浮层、输入胶囊统一质感。\n- **全屏设置页**：设置从居中弹窗改为整页路由，独立分区导航轨（通用 / 模型 / 集成 / 开发者选项），移动端顶部页签。\n- **图标统一**：浏览器 chrome 图标全数切换 Hugeicons 路径（MIT 授权内置），描边与尺寸全局对齐；任务勾选图标同步统一。\n- **侧边栏打磨**：导航改为纵向列表行；「等你」由文字徽标改举手图标；收件箱计数改为 primary 圆角矩形；助手行时间/徽标/计数中心对齐；未读徽标加切口与头像底图统一。\n- **问卷富文本与附件（契约扩展）**：`interaction.reply` 答案项新增 `media_ids` 与结构化 `mentions`（AsyncAPI / Brain / Platform / Rust 四层同步校验）；补充说明升级为与聊天一致的 RichInput 富文本（@助手/@群聊/@设备、粘贴文件），附件即时上传为会话媒体随答案提交，时间线卡片渲染附件；留痕快照按所属会话富化附件描述符。\n- **Mermaid 可用性**：内联图表按实际容器宽自适应（窗口变窄不再溢出对话列）；Lightbox 按舞台实测宽 fit、缩放中心锚定不跳变，弹窗统一为单一代码面表面，缩放百分比常驻显示。",
+  "version": "0.1.0-beta.19",
+  "notes": "### 本次更新\n\n- **修复窗口缩放闪屏**：桌面窗口恢复不透明托底并将外壳中性银灰渐变改为原生同步 `CAGradientLayer` 渲染，同时减少缩放期不必要的布局状态重算，拖拽缩放窗口不再出现侧边栏连续白闪。\n- **修复深浅切换后输入框滞留暗底**：`<GlassSurface>` 材质改为细粒度响应式绑定，从深色模式切回浅色模式后，底部悬浮输入框与液态玻璃胶囊实时刷新为浅色材质。\n- **修复窄窗缩放时右侧栏裁切错位**：聊天、任务、空间、资料库与电脑页的右侧工作栏/详情栏支持随窗口收窄平滑收缩，消除右缘溢出与对齐偏移。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.18/Morph-0.1.0-beta.18-macos-aarch64.tar.gz",
-      "sha256": "3a736c31253797bc1ad6e9cb130dfa93d1173c5f5c5fa8fe57c4656669aa0e64",
-      "size": 42541431
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.19/Morph-0.1.0-beta.19-macos-aarch64.tar.gz",
+      "sha256": "bd53215ff76106e32b2ffcd95823d866df964921921cd8326a195162f0e61001",
+      "size": 42540046
     }
   }
 }
