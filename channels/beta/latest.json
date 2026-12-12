@@ -1,12 +1,12 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.17",
-  "notes": "## Morph macOS v0.1.0-beta.17\n\n### 修复与改进\n- **纯文本 Artifact 预览全覆盖**：单源统一附件、资料库与共享盘的文件识别规则，支持 `Dockerfile`、`Dockerfile.*`、`Makefile`、`Justfile`、`.dockerignore`、`.env.*`、`LICENSE` 及带目录路径的纯文本/源码文件预览；并对未知后缀的 `application/octet-stream` 文件增加有界 UTF-8 字节兜底嗅探。\n- **二进制文件不自动触发下载**：聊天附件卡片与正文行内文件芯片对二进制文件明确展示「不支持预览」，点击主体不再自动弹出保存框，仅右侧独立下载/分享按钮执行保存。\n- **同步服务端优化**：Bot 间互相发送的 `morph_bot` 私聊镜像消息不再计入未读红点强提醒。\n",
+  "version": "0.1.0-beta.18",
+  "notes": "### 本次更新\n\n- **Liquid Glass 视觉体系**：窗口外壳改固定银灰底 + 克制玻璃分级（Apple 原生玻璃，旧系统与其它平台自研折射透镜回退），同心圆角阶梯刷新，选中行、浮层、输入胶囊统一质感。\n- **全屏设置页**：设置从居中弹窗改为整页路由，独立分区导航轨（通用 / 模型 / 集成 / 开发者选项），移动端顶部页签。\n- **图标统一**：浏览器 chrome 图标全数切换 Hugeicons 路径（MIT 授权内置），描边与尺寸全局对齐；任务勾选图标同步统一。\n- **侧边栏打磨**：导航改为纵向列表行；「等你」由文字徽标改举手图标；收件箱计数改为 primary 圆角矩形；助手行时间/徽标/计数中心对齐；未读徽标加切口与头像底图统一。\n- **问卷富文本与附件（契约扩展）**：`interaction.reply` 答案项新增 `media_ids` 与结构化 `mentions`（AsyncAPI / Brain / Platform / Rust 四层同步校验）；补充说明升级为与聊天一致的 RichInput 富文本（@助手/@群聊/@设备、粘贴文件），附件即时上传为会话媒体随答案提交，时间线卡片渲染附件；留痕快照按所属会话富化附件描述符。\n- **Mermaid 可用性**：内联图表按实际容器宽自适应（窗口变窄不再溢出对话列）；Lightbox 按舞台实测宽 fit、缩放中心锚定不跳变，弹窗统一为单一代码面表面，缩放百分比常驻显示。",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.17/Morph-0.1.0-beta.17-macos-aarch64.tar.gz",
-      "sha256": "8913c1ff76fec5f4552c68cbcae8a17d4b7cf407dbad0ed3568866746fb91638",
-      "size": 41129983
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.18/Morph-0.1.0-beta.18-macos-aarch64.tar.gz",
+      "sha256": "3a736c31253797bc1ad6e9cb130dfa93d1173c5f5c5fa8fe57c4656669aa0e64",
+      "size": 42541431
     }
   }
 }
