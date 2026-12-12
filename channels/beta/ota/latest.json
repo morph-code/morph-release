@@ -1,0 +1,14 @@
+{
+  "id": "com.morph.client",
+  "version": "0.1.0-beta.23",
+  "notes": "- 轻量热更新支持后台静默自动下载与签名校验，就绪后再低打扰提示重启，免去额外点击下载\n- 桌面窗口重新获焦时按 30 分钟冷却自动静默检查更新\n- 已有待生效热更新且无在途发信时，macOS 关闭主窗口静默退出以零抢焦方式在下次打开直接进入新版本\n",
+  "platforms": {},
+  "package": {
+    "version": "0.1.0-beta.23",
+    "build": 23,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.23-ota/Morph-0.1.0-beta.23.nshpkg",
+    "sha256": "6db256e8a09bfb3357755e27e9dd2cd2e15ddece5f90ed8ee741a1eeb254f4f0",
+    "size": 5897098,
+    "minRuntime": "0.9.0"
+  }
+}
