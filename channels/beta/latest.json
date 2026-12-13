@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.22",
-  "notes": "### 本次更新\n\n- **接入轻量 OTA 代码热更新能力**：内嵌离线 Ed25519 信任根证书并打通应用内热更新下载、验签、10 秒健康试跑与崩溃自动回滚闭环。从 `v0.1.0-beta.22` 起，后续纯界面与交互修复可直接下载约 5–6 MiB 的签名更新包并秒级重启生效，无需重下完整安装包。\n- **支持整包 zstd 二进制差分升级**：为整包发布引入 `--previous` zstd 差分补丁（本版附带 `v0.1.0-beta.21 → v0.1.0-beta.22` 增量补丁），老版本用户升级壳体时自动优先下载更小的差分补丁。\n",
+  "version": "0.1.0-beta.26",
+  "notes": "### v0.1.0-beta.26 更新摘要（含新版 `morph-computerd` 整包更新）\n\n- **Home 与群聊停止控制与故障恢复（#1400）**：新增群聊按成员精确停止入口、`turn.interrupt` 的 `noop`/`unknown` 诚实反馈，以及 Home/群聊故障单落点恢复分流（支持切换运行位置、云端上下文清空，严禁重放未知外部操作）。\n- **外部 Harness 驱动与协议全面加固（#1401、#1402）**：\n  - **Codex**：修复压缩后上下文刷新延迟至回合结束后以 `developer` 角色注入；分流处理 `requestUserInput`/MCP elicitation/审批反向请求并透出轨迹；补齐 MCP 冷启动宽限、计划工具与推理摘要配置及计划轨迹。\n  - **Antigravity**：拆分毫秒级健康检查与后台 TTL 目录探测，慢 MCP 不再导致设备误报未安装，并支持目录就绪自动广播。\n  - **Claude Code**：引入 `confirmed_seq` 防止未确认 steer 推进水位丢消息；修复 `effort` 热更新与回合边界受控重建，保留 `ultracode` 独立档位并由服务端诚实对账实际生效值。\n  - **控制面与预派发可靠性**：支持登录/后台探测完成后免重连刷新 Harness 目录；三家驱动预派发失败严格回滚 `fetched_seq`，Platform 复用 `SelfHeal` 自愈损坏会话。\n- **界面回归修复（#1403）**：恢复侧边栏与会话顶栏离线状态点显示，修复主干测试回归。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.22/Morph-0.1.0-beta.22-macos-aarch64.tar.gz",
-      "sha256": "c14bd2e480194e837fbb3e06ac5950006faa1a7fe75d78c7b46231d001c4ca29",
-      "size": 42540795,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.26/Morph-0.1.0-beta.26-macos-aarch64.tar.gz",
+      "sha256": "11fa56dbd4582dcd3ce98efad3524fc90a00c9bf17fb8c922268f7bd8d890f18",
+      "size": 42716055,
       "deltas": [
         {
-          "from": "0.1.0-beta.21",
-          "base": "823cb29aee8e0e9df512890a018cb1d952519cf8fad6ddec858225303a3514bc",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.22/Morph-0.1.0-beta.22-macos-aarch64.from-0.1.0-beta.21.patch",
-          "sha256": "a9b2bfa2ca75dcf6a55c1b570d87496e7735dee3dd7f1ebc008e816f69db1ea6",
-          "size": 301217,
-          "result": "cf29d1af5efb9db0140b0e3d18187f6488827dad690759ad093cdcd90391778d"
+          "from": "0.1.0-beta.22",
+          "base": "efc9cedafd53d4ab076eeb8f245fd394f8fa515bc3a26249a7dbe3dcf6773802",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.26/Morph-0.1.0-beta.26-macos-aarch64.from-0.1.0-beta.22.patch",
+          "sha256": "af976eea5ae28139a9a58afa6d96d96a57a67b7cd724cf09981c4affe41c36df",
+          "size": 6085099,
+          "result": "68123d156169b7cf788bd1072be079494bfe9ca7107a9fdb501d550253927aa9"
         }
       ]
     }
