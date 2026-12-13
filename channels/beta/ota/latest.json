@@ -1,14 +1,14 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.24",
-  "notes": "- **多窗口工作台**：右侧工作栏全部 6 类表面（产物、任务、内联任务、共享盘、附件、轨迹）支持拖出独立原生窗口、跨窗拖入多标签合并、同窗水平拖拽重排、实时落点高亮环与单标签/全部放回主窗口\n- **独立会话窗口**：左侧边栏展开态与收起态双击指挥官、专业助手或群聊头像，即可弹出独立单聊/群聊窗口，独立订阅保活与已读门控\n- **跨重启布局与快捷键**：按账号持久化多窗口与多标签布局（登出/撤权 Fail-Closed 清空、实时同步自动回收归档/已删僵尸窗）；新增窗口级 `⌘W`、`⌘⇧[`/`⌘⇧]`、`⌘1`–`⌘9` 标签快捷键\n- **侧栏与窗口细节打磨**：左侧边栏收起态升级为 88px 对称纯图标/头像轨，统一主/独立窗口 macOS 交通灯同心几何对齐\n",
+  "version": "0.1.0-beta.25",
+  "notes": "- **紧凑折叠侧边栏（`56px`）**：移除折叠态顶部冗余空白，将导航图标、中部头像轨与底部工具区收紧为更紧凑均衡的视觉节奏，并跨重启持久化记住折叠偏好\n- **macOS 红绿灯动态右移**：左侧边栏收起时自动将系统交通灯移入主内容 `44px` 顶栏与 `[◧]` 开关并列，与首枚搜索图标及页面标题严格水平齐平；展开或窄窗隐藏时自动回归左上角圆角同心位\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.24",
-    "build": 24,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.24-ota/Morph-0.1.0-beta.24.nshpkg",
-    "sha256": "2c86063e9bd4931bd76780e2b591e92587a2b31683e2c92e2150ef373ef2f4bb",
-    "size": 6019412,
+    "version": "0.1.0-beta.25",
+    "build": 25,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.25-ota/Morph-0.1.0-beta.25.nshpkg",
+    "sha256": "7e9e1f4223ddfd4537da9f78c1f79b7990eb9b889eb9f9bccab7541fbe5a05a6",
+    "size": 6021115,
     "minRuntime": "0.9.0"
   }
 }
