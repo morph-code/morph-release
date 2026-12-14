@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.29",
-  "notes": "### 本次更新（v0.1.0-beta.29，含桌面客户端与内置 `morph-computerd` 全量升级）\n\n- **桌面端五页 UI 重构与动效打磨（#1425）**：全面优化任务、空间、电脑、详情与资料库五页视觉层次、交互细节与过渡动效，并为左侧导航栏私聊与群聊入口新增统一右键上下文菜单（#1420）。\n- **多 Bot 任务编排协议与客户端对齐（#1417 / #1418 / #1421 / #1422 / #1423 / #1424 / #1426）**：\n  - 同步服务端退役历史 `Quest` 概念，产物来源与修订枚举硬切为 `task_session`，静默收口原因码统一为 `silent_turn_close`；\n  - 内置 `morph-computerd` 补齐全部结案门禁与人类急停永久拒绝码（防止被拒 `task_post` 滞留本地 Outbox 重放），同步全部 `morph` CLI Help、拆分 `Subagent` 瞬态重试提示、稀疏透出 `HomeActiveTasks.stopped_by_human`，并清理退役的 `--action` 与隐藏 `--json` 参数。\n",
+  "version": "0.1.0-beta.30",
+  "notes": "## Morph v0.1.0-beta.30\n\n### 新增功能\n- **外部计算节点 Pi Harness 全栈支持（#1429）**：支持在个人电脑或内网机器上通过 Pi（`pi --mode rpc`）接入企业内部模型网关、Ollama/vLLM/llama.cpp 等本机推理引擎与 `~/.pi/agent/models.json` 自定义 Provider；支持模型与思考强度自动发现、保留 `provider / ...` 前缀防多网关重名、Pi 品牌图标、流式回复、原生会话派生、热切换与服务参数透传。\n\n### 改进与修复\n- **外部运行状态同步与默认 steer 对齐（#1428）**：同步外部 Harness `in_flight` 排空队列状态、统一默认消息投递走 `steer`，并补充长任务阶段汇报提示。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.29/Morph-0.1.0-beta.29-macos-aarch64.tar.gz",
-      "sha256": "2a5389fdb15c798441e6a14a0917ce793255a786139e9bee3c1abeae5b5d4fdc",
-      "size": 42749472,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.30/Morph-0.1.0-beta.30-macos-aarch64.tar.gz",
+      "sha256": "ad7de2642c30c8c86feca85ede203d33466be0941bb36ff07d2c0906315986cb",
+      "size": 42906558,
       "deltas": [
         {
-          "from": "0.1.0-beta.28",
-          "base": "f7ad0cda2621b6c3bf33fd1f418ebd23f1024ee5330856c91bbbe7b832d33a68",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.29/Morph-0.1.0-beta.29-macos-aarch64.from-0.1.0-beta.28.patch",
-          "sha256": "01f59a1da7021755bfe7730bafe0c5d4da451d3962f07d71de8d7cf8a807a978",
-          "size": 1068132,
-          "result": "0664d4eb004a74c690e6d22aa557604c004ce58bbaf1908843364bf49d7b0963"
+          "from": "0.1.0-beta.29",
+          "base": "20889714a56fe114c8066609d3a514c316bb2ac6ee839af363d38c57abb8c069",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.30/Morph-0.1.0-beta.30-macos-aarch64.from-0.1.0-beta.29.patch",
+          "sha256": "92cb355a8c9f43535a94240b0169440320cc75459d44978e4f05f985469dafa2",
+          "size": 5602230,
+          "result": "36b8f872893c753d8cec96ae89a5c3a81f62a8eee53c1ed6fd1ef6662d15879b"
         }
       ]
     }
