@@ -1,14 +1,14 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.25",
-  "notes": "- **紧凑折叠侧边栏（`56px`）**：移除折叠态顶部冗余空白，将导航图标、中部头像轨与底部工具区收紧为更紧凑均衡的视觉节奏，并跨重启持久化记住折叠偏好\n- **macOS 红绿灯动态右移**：左侧边栏收起时自动将系统交通灯移入主内容 `44px` 顶栏与 `[◧]` 开关并列，与首枚搜索图标及页面标题严格水平齐平；展开或窄窗隐藏时自动回归左上角圆角同心位\n",
+  "version": "0.1.0-beta.28",
+  "notes": "Morph v0.1.0-beta.28 (OTA build 28)\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.25",
-    "build": 25,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.25-ota/Morph-0.1.0-beta.25.nshpkg",
-    "sha256": "7e9e1f4223ddfd4537da9f78c1f79b7990eb9b889eb9f9bccab7541fbe5a05a6",
-    "size": 6021115,
+    "version": "0.1.0-beta.28",
+    "build": 28,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.28-ota/Morph-0.1.0-beta.28.nshpkg",
+    "sha256": "080b4c409f7f0135dbfe6dcc101ebc364c4a37989dfc63fbd9635dc983897ad1",
+    "size": 6167557,
     "minRuntime": "0.9.0"
   }
 }
