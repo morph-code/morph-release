@@ -1,28 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.33",
-  "notes": "## v0.1.0-beta.33\n\n### 新能力与体验优化\n- **物理与无头节点安全自更新**：支持端侧离线 Ed25519 验签（`computerd.json.sig`）、SHA-256 核验、防降级、`--version` 预检、在途任务空闲等待与原地 `exec()` 平滑切换；「电脑」页新增顶栏「更新全部（N）」、单台实时更新进度，以及桌面端/手动节点的诚实升级指引。\n- **本机零网络文件直读与远端 WS 兜底**：浏览本机设备文件优先走同机 Unix Socket，未运行或失败立即降级 `local_direct` 零网络直读（绝不走云端 P2P）；跨设备 P2P 不可达时自动降级至控制面 WS 中继兜底，旧版本节点 0ms 清晰提示升级。\n- **全站默认可点击 `<morph:ref />` 与标准成对 XML 支持**：同步支持 `<morph:ref to=\"...\">label</morph:ref>` 与自闭合标签，锐化云端 Brain 与外部 Harness 默认引用指引（优先以 `env:<slug>/<path>` 引用可访问设备文件），并打通任务说明、Markdown 产物、共享盘文档、设备手册与空间简报的点击直达。\n- **桌面端细节打磨**：Bot/群详情富文本与无框分区、等宽电脑卡片与消息乐观发送体验优化。\n",
+  "version": "0.1.0-beta.36",
+  "notes": "Morph v0.1.0-beta.36 (build 36, macOS arm64)\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.33/Morph-0.1.0-beta.33-macos-aarch64.tar.gz",
-      "sha256": "12f0f99fd98a2bf5a4fe66f7180460670ac02cfec1aedb36d48ee649e2f5cae2",
-      "size": 54342842,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.36/Morph-0.1.0-beta.36-macos-aarch64.tar.gz",
+      "sha256": "06ed6da1c0b170221c92b35b204afa7acec5f7fa2cda328847db1062ba5607ad",
+      "size": 55480796,
       "deltas": [
         {
-          "from": "0.1.0-beta.32",
-          "base": "56f14346beee5565f3b2356f8ceaf54f54230383086cbec335094b2345fc900e",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.33/Morph-0.1.0-beta.33-macos-aarch64.from-0.1.0-beta.32.patch",
-          "sha256": "b4fa28982e628182caf691f87032be1f3f4bb0b980ed1c6d9608a77374e63b68",
-          "size": 16106998,
-          "result": "76c349618a15bcb63c3b168f83d29405168f9dc4a7e373eaa880c07cd07c5e92"
-        },
-        {
-          "from": "0.1.0-beta.28",
-          "base": "f7ad0cda2621b6c3bf33fd1f418ebd23f1024ee5330856c91bbbe7b832d33a68",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.33/Morph-0.1.0-beta.33-macos-aarch64.from-0.1.0-beta.28.patch",
-          "sha256": "b195b609ce031c5122f4828f639d76a2ccb6a931adb8928408039607d8fd4255",
-          "size": 30528151,
-          "result": "76c349618a15bcb63c3b168f83d29405168f9dc4a7e373eaa880c07cd07c5e92"
+          "from": "0.1.0-beta.29",
+          "base": "20889714a56fe114c8066609d3a514c316bb2ac6ee839af363d38c57abb8c069",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.36/Morph-0.1.0-beta.36-macos-aarch64.from-0.1.0-beta.29.patch",
+          "sha256": "223002f7ad38513f77d05f88485f675637d5ad4cc92d7215cf628d340be2a14a",
+          "size": 25731022,
+          "result": "216f1e1173c1bd82d6825e1419755b1108d21713f2f154c3848f4886ce93bdd5"
         }
       ]
     }
