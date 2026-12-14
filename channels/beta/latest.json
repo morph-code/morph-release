@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.30",
-  "notes": "## Morph v0.1.0-beta.30\n\n### 新增功能\n- **外部计算节点 Pi Harness 全栈支持（#1429）**：支持在个人电脑或内网机器上通过 Pi（`pi --mode rpc`）接入企业内部模型网关、Ollama/vLLM/llama.cpp 等本机推理引擎与 `~/.pi/agent/models.json` 自定义 Provider；支持模型与思考强度自动发现、保留 `provider / ...` 前缀防多网关重名、Pi 品牌图标、流式回复、原生会话派生、热切换与服务参数透传。\n\n### 改进与修复\n- **外部运行状态同步与默认 steer 对齐（#1428）**：同步外部 Harness `in_flight` 排空队列状态、统一默认消息投递走 `steer`，并补充长任务阶段汇报提示。\n",
+  "version": "0.1.0-beta.31",
+  "notes": "## Morph v0.1.0-beta.31\n\n### 新增功能\n- **设备只读文件树与按需惰性 iroh P2P 直连传输（#1431 / #1432 / #1433）**：Platform 新增 P2P 文件树控制面信令与签票；`morph-computerd` 落地 `DeviceFsRpc v1` 只读文件树与按需惰性 iroh P2P 服务端；桌面端 `morph-native` 落地 UDS / iroh P2P 传输与 `p2p-ticket` 接口。\n\n### 改进与修复\n- **Task 详情页实时执行阶段与审批体验重构（#1434）**：重构 Task 详情页实时执行阶段呈现、吸底富文本审批栏与默认贴底定位。\n- **发布脚本稳健性加固（#1435）**：统一桌面端、OTA 与 `morph-computerd` GitHub Release 上传经 HTTP/1.1 幂等建版与单文件断流自动重试。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.30/Morph-0.1.0-beta.30-macos-aarch64.tar.gz",
-      "sha256": "ad7de2642c30c8c86feca85ede203d33466be0941bb36ff07d2c0906315986cb",
-      "size": 42906558,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.31/Morph-0.1.0-beta.31-macos-aarch64.tar.gz",
+      "sha256": "cea94d99cc6d2bc6081524bab5c3d10e4e1bcad0fa6d6a052f9cbf8f6da5694f",
+      "size": 48081519,
       "deltas": [
         {
-          "from": "0.1.0-beta.29",
-          "base": "20889714a56fe114c8066609d3a514c316bb2ac6ee839af363d38c57abb8c069",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.30/Morph-0.1.0-beta.30-macos-aarch64.from-0.1.0-beta.29.patch",
-          "sha256": "92cb355a8c9f43535a94240b0169440320cc75459d44978e4f05f985469dafa2",
-          "size": 5602230,
-          "result": "36b8f872893c753d8cec96ae89a5c3a81f62a8eee53c1ed6fd1ef6662d15879b"
+          "from": "0.1.0-beta.30",
+          "base": "bbb941eeded20e143b6c66d0fddeea6e15c94060ea1b63f60b933a4e1271c65d",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.31/Morph-0.1.0-beta.31-macos-aarch64.from-0.1.0-beta.30.patch",
+          "sha256": "5fbebcf10cb4914bd31b66204820f99ddebd7aa08607504d9833972402a597b5",
+          "size": 16120847,
+          "result": "6e427c6be3c45ae0cfba52ecc41ad28b1057937f2f753352f25cf273de062fa1"
         }
       ]
     }
