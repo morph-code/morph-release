@@ -1,14 +1,14 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.38",
-  "notes": "Morph v0.1.0-beta.38 (OTA build 38)\n",
+  "version": "0.1.0-beta.40",
+  "notes": "Morph v0.1.0-beta.40 (OTA build 40)\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.38",
-    "build": 38,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.38-ota/Morph-0.1.0-beta.38.nshpkg",
-    "sha256": "a708b5e396bf25e17fc629c7fc35c599e6373b30587522d0e7bb722b79c5330f",
-    "size": 6662446,
+    "version": "0.1.0-beta.40",
+    "build": 40,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.40-ota/Morph-0.1.0-beta.40.nshpkg",
+    "sha256": "632d232fd628b2653fae8d56b1c248fc3601bcd3839135b961dc5fcce50ed7c9",
+    "size": 6760912,
     "minRuntime": "0.9.0"
   }
 }
