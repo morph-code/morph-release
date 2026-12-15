@@ -1,14 +1,14 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.35",
-  "notes": "## Morph v0.1.0-beta.35 (OTA)\n\n### 亮点更新\n- **私聊 / 群聊 / Task 精确跳未读与共享细分割线**：点击进入含未读消息的私聊、群聊或任务时间线时自动冻结已读水位并精准定位首条未读上方，显示共享 1px 发丝分割线「以下为未读消息」；跨自然日首条未读自动合并为单条发丝线（如「今天 · 以下为未读消息」），杜绝双线叠加并在清除分割线后自动恢复日期分组；超过一屏保持未读直至回底或点击「回到最新消息」。\n- **Task 时间线复用左侧鱼眼标尺**：任务工作区复用主对话左侧 `ConversationTimelineRail` 鱼眼时间线标尺，提取人类消息锚点并支持悬停预览提问与助手回复摘要、点击刻度/上下钮平滑跳转与柔和高亮；`TasksPage` 默认左列宽度收敛至 `320px`，默认 `1360px` 窗口即常显标尺。\n- **平台零新表按主体水位投影**：`ConversationSummaryItem.read_cursor` 与 `TaskDetailItem.human_read_at` 按当前主体隔离投影，`inbox.mark_read` 同步刷新任务详情水位。\n",
+  "version": "0.1.0-beta.38",
+  "notes": "Morph v0.1.0-beta.38 (OTA build 38)\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.35",
-    "build": 35,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.35-ota/Morph-0.1.0-beta.35.nshpkg",
-    "sha256": "558c936b2ca760579d81e51540530df4158dd84f6c81191453534cf6bc2880ca",
-    "size": 6596572,
+    "version": "0.1.0-beta.38",
+    "build": 38,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.38-ota/Morph-0.1.0-beta.38.nshpkg",
+    "sha256": "a708b5e396bf25e17fc629c7fc35c599e6373b30587522d0e7bb722b79c5330f",
+    "size": 6662446,
     "minRuntime": "0.9.0"
   }
 }
