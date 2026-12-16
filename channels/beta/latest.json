@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.39",
-  "notes": "Morph v0.1.0-beta.39 (build 39, macOS arm64)\n",
+  "version": "0.1.0-beta.41",
+  "notes": "Morph v0.1.0-beta.41 (build 41, macOS arm64)\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.39/Morph-0.1.0-beta.39-macos-aarch64.tar.gz",
-      "sha256": "d5cea31b64446c5a8a955c2bf3cf96af16fd13d7aff8a1228bfc09aa06d58896",
-      "size": 55642328,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.41/Morph-0.1.0-beta.41-macos-aarch64.tar.gz",
+      "sha256": "d0eda4ea3aa58ebbfc35b5a874a35b6de58fb81350741784a624c4159fe21915",
+      "size": 56216155,
       "deltas": [
         {
-          "from": "0.1.0-beta.37",
-          "base": "298246f50017210c97d5adb1b5ab79215332e8b48a2259b0c48151470ccd97a8",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.39/Morph-0.1.0-beta.39-macos-aarch64.from-0.1.0-beta.37.patch",
-          "sha256": "e00d4a6cb9929927e33f042c50633bf5ad0afb309327f08f3da966464a7f33fb",
-          "size": 2393253,
-          "result": "cf643b3d3f727d9a0fc908f957db1d03804ccc940160720074cd159421e64408"
+          "from": "0.1.0-beta.39",
+          "base": "140b6387d0954495b48e4eb385bd2e5220fe1a548542d2b1f0fd1b30139320d0",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.41/Morph-0.1.0-beta.41-macos-aarch64.from-0.1.0-beta.39.patch",
+          "sha256": "e206b2233438c6be89cfa159dfc98a010e1f0d3cd9348d0b1bca4b7be857c372",
+          "size": 10447284,
+          "result": "ddc6c0e26d391190ecc3844ed166f6bbd55969db783f312c8ac9e5c0a1eedfae"
         }
       ]
     }
