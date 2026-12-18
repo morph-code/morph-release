@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.48",
-  "notes": "Morph v0.1.0-beta.48 (build 48, macOS arm64)\n",
+  "version": "0.1.0-beta.49",
+  "notes": "## Morph v0.1.0-beta.49\n\n### 新增功能与体验优化\n- **Provider 目录自动与手动刷新（#1569）**：`morph-computerd` 建连后周期探测 Provider 登录态与模型目录（稳态 5 分钟、未登录 30 秒），客户端电脑详情页新增手动刷新按钮与上次检查时间。\n- **聊天宽度设置（#1572）**：设置 → 通用新增「聊天宽度」（适中 768px / 宽 1024px / 全宽），同步适配消息时间线标尺防遮挡。\n- **Trigger 工具与 CLI 对齐（#1573）**：对齐 ExecTools 契约并补齐 8 项 `$.trigger.*` 工具与 `morph trigger` CLI。\n\n### 稳定性与问题修复\n- **陈旧凭据常驻子进程自动回收（#1570）**：Antigravity / Pi / Claude / Codex 在账号切换重登录、凭据失效或配额耗尽后自动回收旧子进程，无需手动切换思考强度重拉进程。\n- **交回人类任务决策闭环（#1571）**：修复 `Bot → Human` 任务审阅操作报 `409 state_conflict`，未指派任务人类评论自动清通知，任务页提供「确认接手 / 标记已完成」。\n- **Markdown 表格内资源引用布局（#1574）**：表格内任务/资源引用改用紧凑文本链接与 NSH AST 识别，修复芯片溢出重叠相邻列。\n- **`silent_turn_close` 与陈旧 `needs_you_detail` 修复（#1576）**：外部任务结构化提问（`platform_task_interactions`）与任务锚定草稿审批卡纳入活跃等待豁免；切换 `needs_you` 类型自动清空上一任详情，助手活跃恢复自动清理陈旧 `silent_turn_close` 阻断与 `task.stalled` 督工事件。\n- **云端 `conv.activity` 僵尸进度复活修复（#1577）**：取消 `reset_turn` 在途防抖刷新定时器、空闲态禁止复活旧步骤、补齐 `waiting_user` / `waiting_external` / `suspended` 收口与权威回合起点切片，消除进度条假死与耗时漂移。\n- **侧栏相对时间与自动化预览优化（#1578）**：侧栏新增 30 秒响应式共享时钟消除时间冻结；静默 `morph_automation` 触发不再顶掉侧栏最后一条真实消息与时间戳；桌面通知改用纯协议字段（`unread_count` / `read_cursor`）判定。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.48/Morph-0.1.0-beta.48-macos-aarch64.tar.gz",
-      "sha256": "4e39a9aa6801e2b404d6cede3edd77263247929ed6d20763ddf3ebf4ac125c2a",
-      "size": 57143016,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.49/Morph-0.1.0-beta.49-macos-aarch64.tar.gz",
+      "sha256": "b7ec0ac6d5cf8b83c3dc54d36cac4b3fecf2372eb3e69cca68790e4032bedb3d",
+      "size": 57470926,
       "deltas": [
         {
-          "from": "0.1.0-beta.47",
-          "base": "3693bada1af47ef6522d6283eee07234125b14aa5a606d8aab91e44629acaca2",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.48/Morph-0.1.0-beta.48-macos-aarch64.from-0.1.0-beta.47.patch",
-          "sha256": "1a8947e0f36ccfc77260c20aaac394ab42df7de44616e712521deeddc313e7e3",
-          "size": 3067236,
-          "result": "dc8b7020f683eb33e50b5280b90ea4d95a268e3b394934e7cb416f8cef633b01"
+          "from": "0.1.0-beta.48",
+          "base": "311ccfc1451e56332408c44a6b562379690c2c68d62c981b8f5734d841d2311d",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.49/Morph-0.1.0-beta.49-macos-aarch64.from-0.1.0-beta.48.patch",
+          "sha256": "4ef42b2765b0da3ac50bec0a2335293755814c14abf2a09da04cf145b556e358",
+          "size": 13818705,
+          "result": "3c916266e2c06aeaa7f999d6a3089342478edeff5d7f0f2a8a79c44e958edbf6"
         }
       ]
     }
