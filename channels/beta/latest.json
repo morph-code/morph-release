@@ -1,20 +1,36 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.49",
-  "notes": "## Morph v0.1.0-beta.49\n\n### 新增功能与体验优化\n- **Provider 目录自动与手动刷新（#1569）**：`morph-computerd` 建连后周期探测 Provider 登录态与模型目录（稳态 5 分钟、未登录 30 秒），客户端电脑详情页新增手动刷新按钮与上次检查时间。\n- **聊天宽度设置（#1572）**：设置 → 通用新增「聊天宽度」（适中 768px / 宽 1024px / 全宽），同步适配消息时间线标尺防遮挡。\n- **Trigger 工具与 CLI 对齐（#1573）**：对齐 ExecTools 契约并补齐 8 项 `$.trigger.*` 工具与 `morph trigger` CLI。\n\n### 稳定性与问题修复\n- **陈旧凭据常驻子进程自动回收（#1570）**：Antigravity / Pi / Claude / Codex 在账号切换重登录、凭据失效或配额耗尽后自动回收旧子进程，无需手动切换思考强度重拉进程。\n- **交回人类任务决策闭环（#1571）**：修复 `Bot → Human` 任务审阅操作报 `409 state_conflict`，未指派任务人类评论自动清通知，任务页提供「确认接手 / 标记已完成」。\n- **Markdown 表格内资源引用布局（#1574）**：表格内任务/资源引用改用紧凑文本链接与 NSH AST 识别，修复芯片溢出重叠相邻列。\n- **`silent_turn_close` 与陈旧 `needs_you_detail` 修复（#1576）**：外部任务结构化提问（`platform_task_interactions`）与任务锚定草稿审批卡纳入活跃等待豁免；切换 `needs_you` 类型自动清空上一任详情，助手活跃恢复自动清理陈旧 `silent_turn_close` 阻断与 `task.stalled` 督工事件。\n- **云端 `conv.activity` 僵尸进度复活修复（#1577）**：取消 `reset_turn` 在途防抖刷新定时器、空闲态禁止复活旧步骤、补齐 `waiting_user` / `waiting_external` / `suspended` 收口与权威回合起点切片，消除进度条假死与耗时漂移。\n- **侧栏相对时间与自动化预览优化（#1578）**：侧栏新增 30 秒响应式共享时钟消除时间冻结；静默 `morph_automation` 触发不再顶掉侧栏最后一条真实消息与时间戳；桌面通知改用纯协议字段（`unread_count` / `read_cursor`）判定。\n",
+  "version": "0.1.0-beta.50",
+  "notes": "### 核心升级（`v0.1.0-beta.50`）\n\n- **统一运行时架构（Wave 5 全量落地）**：`Morph Cloud` 与外部 Harness 全面收敛至单一 `Morph.PromptSpec` v2、冻结系统提示词前缀与 `context_epoch`、云端双槽 Context Delta Compiler，以及无状态 CodeRuns Trigger；`morph-computerd` 同步升至 `0.3.0`（带退出码 3 凭据保护与升包自愈）。\n- **任务一等取消状态**：支持独立「已取消（`cancelled`）」视图、级联取消未完成子任务与确认弹窗，与归档彻底解耦。\n- **产物修订 Commit 规范**：保存、发布与恢复产物改为 Git 风格必填单行标题与富文本说明，历史抽屉与详情弹窗支持富文本渲染与长内容溢出治理。\n- **交互与体验优化**：聊天列表 `@我` 快速跳转、Markdown 文件预览悬浮目录（TOC）、复制消息/产物自动转换引用格式、用户档案偏好支持富文本编辑、跨 Bot Runtime/模型切换审批草稿。\n\n> **升级提示**：本版本 `morph-computerd` 最低协议版本为 `0.3.0`，请先将各桌面端与无头节点更新至 `v0.1.0-beta.50`，随后即可无缝对接新版云端服务。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.49/Morph-0.1.0-beta.49-macos-aarch64.tar.gz",
-      "sha256": "b7ec0ac6d5cf8b83c3dc54d36cac4b3fecf2372eb3e69cca68790e4032bedb3d",
-      "size": 57470926,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.50/Morph-0.1.0-beta.50-macos-aarch64.tar.gz",
+      "sha256": "7b46a5f85beaacce7709f1adbade0185d0265e9bd2076f3e8624e5db345ea2ee",
+      "size": 57422046,
       "deltas": [
+        {
+          "from": "0.1.0-beta.49",
+          "base": "b8b4509b201fa5fc6a3924118a73d72262b34ea400995008973c68746a044905",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.50/Morph-0.1.0-beta.50-macos-aarch64.from-0.1.0-beta.49.patch",
+          "sha256": "4585447e74b3d7be615733541430b07472c6c3788b800b706430d656fbc5bc6e",
+          "size": 14369451,
+          "result": "1dcbb40fea55d26a461c2b892b3fd3fd33fe1255408e97ab5fe7317dff42e0e3"
+        },
         {
           "from": "0.1.0-beta.48",
           "base": "311ccfc1451e56332408c44a6b562379690c2c68d62c981b8f5734d841d2311d",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.49/Morph-0.1.0-beta.49-macos-aarch64.from-0.1.0-beta.48.patch",
-          "sha256": "4ef42b2765b0da3ac50bec0a2335293755814c14abf2a09da04cf145b556e358",
-          "size": 13818705,
-          "result": "3c916266e2c06aeaa7f999d6a3089342478edeff5d7f0f2a8a79c44e958edbf6"
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.50/Morph-0.1.0-beta.50-macos-aarch64.from-0.1.0-beta.48.patch",
+          "sha256": "ee9cd9265bb2db6b8459f1913c0762327a4c62a83553938ece07ebd1065fff3c",
+          "size": 16309052,
+          "result": "1dcbb40fea55d26a461c2b892b3fd3fd33fe1255408e97ab5fe7317dff42e0e3"
+        },
+        {
+          "from": "0.1.0-beta.42",
+          "base": "a8353bd1c4e5fdb663d2754690d79fb42d47b512fed62567979fa96f2fafaa51",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.50/Morph-0.1.0-beta.50-macos-aarch64.from-0.1.0-beta.42.patch",
+          "sha256": "a7fa31a110286eb8943ce6c74c6ea58056e9b95ed9343767c68740d7ed192f4a",
+          "size": 19866823,
+          "result": "1dcbb40fea55d26a461c2b892b3fd3fd33fe1255408e97ab5fe7317dff42e0e3"
         }
       ]
     }
