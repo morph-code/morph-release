@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.51",
-  "notes": "Morph v0.1.0-beta.51 (build 51, macOS arm64)\n",
+  "version": "0.1.0-beta.52",
+  "notes": "## Morph v0.1.0-beta.52\n\n### 亮点与体验改进\n- **任务单话筒与时间线体验升级**：所有 Task 统一聚焦于任务时间线与审批交互（支持与 Peer Bot 私聊协作），由 Home 会话作为统一对外沟通出口；Home 同步到 Task 的消息在客户端默认折叠为紧凑动态条，展开显示完整正文与附件。\n- **活跃执行过程按时间切片**：在任务工作区与聊天主对话中，执行过程中插入的新人类消息或同步消息自动将活跃执行步骤按时间切分，前段折叠展示、尾部共享展开态，不再错位。\n- **右侧边栏多标签体验修复与收敛**：修复侧边栏切换 Task 标签页无效与冷加载冻结问题，移除顶栏 `...` 菜单并收敛至单标签右键菜单，新增 `⌄` 已打开标签列表浮层便于快速切换。\n- **Trigger 显式目标与防重复保护**：`wake` 触发器要求显式会话目标（支持 `\"current\"` / `\"home\"`），新建任务改为显式 `new_task`；拦截 `observed_scope_id` 与纯定时条件的无效组合；重复新建任务在存在进行中任务时自动去重防叠罗汉。\n- **外部节点密钥安全通道**：外部 Harness 宿主节点支持隐式最小 `shell` 密钥注入通道与云/端对等 `delivery=\"environment\"` 发卡前 Fail-Closed 校验。\n\n### 核心控制面与存储架构升级\n- **Brain 纯内核与数据模型收敛（63 → 49 表）**：完成 Brain 纯内核 7 表与 Platform/Channel 42 表收敛，移除生产锁序表并启用零豁免事务边界守护与三重 AST 边界门禁。\n- **高并发与零空转优化**：Outbox 派发器升级为有界跨分区并发排空；接通 5 张高频流水表的分批生命周期自动清理；合并强失效 PostgreSQL LISTEN 总线连接；消除 6 处后台空闲盲轮询并升级为事件驱动与异步单飞调度。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.51/Morph-0.1.0-beta.51-macos-aarch64.tar.gz",
-      "sha256": "09719d7b7cc67bb5c943ce0cd2e3f8b1e6d6e990fa85d42dc0bd2c3e5b62ae18",
-      "size": 58237994,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.52/Morph-0.1.0-beta.52-macos-aarch64.tar.gz",
+      "sha256": "bbb5da166d866f50c0c57864656ab481a8cd49bce0105d7af6b0fa081d52aba9",
+      "size": 58248266,
       "deltas": [
         {
-          "from": "0.1.0-beta.50",
-          "base": "9048b8b6a0825e113afce13b42230fe3a3219e0db5a0cf3651ac76afa6b4801b",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.51/Morph-0.1.0-beta.51-macos-aarch64.from-0.1.0-beta.50.patch",
-          "sha256": "7e4d15b0951e9b073d318afccc030aa12799fb4bdb25ce93cd811d7386993ed9",
-          "size": 18871170,
-          "result": "9501279c1c79965dd5b910331d8f3e158aead0250cab9c7c7ba35d5441305584"
+          "from": "0.1.0-beta.51",
+          "base": "a7d784ff3d304d445d23bdfda93cfaa251edacf234dc59612f75246a527aa99c",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.52/Morph-0.1.0-beta.52-macos-aarch64.from-0.1.0-beta.51.patch",
+          "sha256": "1aa87736f17da0f6dbbcfbf2b14a78cbf14dc7397bcde1fdde2ce08f704d2380",
+          "size": 1204530,
+          "result": "1812c4afbd1cb1f8d5c6d73d5dc9691ee6508ec0fbb81c596d08faf3c020bbc4"
         }
       ]
     }
