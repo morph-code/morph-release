@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.53",
-  "notes": "## v0.1.0-beta.53\n\n### 稳定性与流量优化\n- **Claude 429 限流稳健恢复**：区分临时速率限制与硬配额耗尽，不再误杀 Claude 子进程，引入分钟级退避与冷却窗口平滑续跑。\n- **设备连接无损压缩与大回执修复**：`/v1/computers/connect` 上行默认启用 100% 无损 Gzip Binary 帧压缩（上行体积压缩 4–8 倍），将单帧上限提升至 32 MiB，并瘦身握手 `Outbound::Hello` 回执载荷，消除大输出断连重连循环与闪断轰炸。\n- **云端活跃态准确归约**：修复就绪态与后台预压缩导致云端会话误停留在「思考中」的问题；修复外部轨迹时间戳格式为标准 RFC3339 UTC 毫秒。\n\n### 桌面端与协作体验\n- **模型与运行位置选择器重排**：修复三栏关联错位与超长模型名挤压碰撞；支持选定模型后进入思考深度（effort）第二步确认并单次提交生效；修复云端任务运行时切换弹窗默认预选。\n- **任务模型透出与阻塞一键切换**：任务顶栏直接展示当前模型短名，底部运行/限流/离线阻塞卡片支持一键切换模型或运行位置并自动解除阻塞继续推进。\n- **任务时间线刷新与切片**：修复客座评论后任务版本未递增导致的刷新滞后；按真实时间线切片活跃执行过程与历史多轮追问回合。\n\n### 平台维护与底层升级\n- **PostgreSQL 18.7 升级**：Beta 数据库原地停机升级至 PostgreSQL 18.7（开启 `data_checksums=on`）。\n- **协议与历史状态收敛**：移除用户侧手动 `/compact` 入口及外部主动压缩推拉链路（保留云端自动压缩、外部自动压缩观测与模型内部 `$.session.compact`）；统一跨端附件、Ask 与 Task 字段并一次性幂等清理 Beta 历史冗余状态。\n",
+  "version": "0.1.0-beta.54",
+  "notes": "## v0.1.0-beta.54\n\n### 多助手协作与自动化\n- **任务正文 `@助手` 自动唤醒**：在任务回复、状态更新以及端侧 `morph task post` / `morph task reply` 正文中输入 `@助手名` 即可自动匹配并唤醒对应助手（支持带空格中英文名、跳过代码块与邮箱），未匹配到助手时返回轻量提示且不中断任务推进。\n- **协作轮次由硬阻断升级为稀疏软提示**：取消任务客座评论、`@提及` 跳转、连续助手改派及助手间私聊的静态轮次硬阻断，改为在整数倍里程碑处下发轻量软提示（其余轮次静默），由助手自主判断是否收口，不再因固定阈值卡死或强行交由人工接管。\n- **周期自动化离线不误杀**：外部电脑普通离线或休眠时，周期触发任务不再累加致命失败次数或自动停用；设备重连上线后自动恢复调度（仅设备被显式吊销时才标记失效）。\n\n### 桌面端与时间线体验\n- **清除云端任务裸轨迹刷屏**：修复已完成云端任务时间线出现原始工具调用记录刷屏的问题，统一收纳回折叠过程摘要条；同步修复完成态任务偶发不显示过程摘要的问题。\n- **主对话归档态多轮插话过程切片**：为过程摘要补齐标准时间戳，归档态与实时态一致地按用户在执行中途的每条插话将过程原位切片折叠展示。\n\n### 权限与边界加固\n- **外部助手静态环境授权上限校验**：收紧外部电脑助手的静态托管环境写侧与读侧授权边界，确保授权校验前后一致。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.53/Morph-0.1.0-beta.53-macos-aarch64.tar.gz",
-      "sha256": "93471323bfe0e6b0acba911f82b0cf929895a891053eeb09b4c6d0608fae3a37",
-      "size": 57591732,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.54/Morph-0.1.0-beta.54-macos-aarch64.tar.gz",
+      "sha256": "683eb14dcc99eaaa498d6a89e6405df9b8fae3e1b67f93bb73d8d87a2f93bacb",
+      "size": 57616683,
       "deltas": [
         {
-          "from": "0.1.0-beta.52",
-          "base": "030f283f964f53f0b60e09a3792122e50f7271b229f4030acab3d335639b17c9",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.53/Morph-0.1.0-beta.53-macos-aarch64.from-0.1.0-beta.52.patch",
-          "sha256": "a96090b3cb93ad10e2a506efdd2f02098cb62dc3fca67cc06bc1c1f68f2a7339",
-          "size": 16310877,
-          "result": "f0215b2f4a7b301cab9cb318f6c64993d3699b71a98b4ca92a2396a8c35bf347"
+          "from": "0.1.0-beta.53",
+          "base": "80a815912a5ed8c9ea07d1c17002dab48d4a478d7010b31c45d26811eb8e8aff",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.54/Morph-0.1.0-beta.54-macos-aarch64.from-0.1.0-beta.53.patch",
+          "sha256": "62f8e3a8f73462d3adcc10aef911f9840886280cb6cb92502feaee5f77807ac3",
+          "size": 2964300,
+          "result": "f9ff0a8c6834a6e6b1bd1b9ff1d9c82265fdef71d149ed6f57075aa3498b83fc"
         }
       ]
     }
