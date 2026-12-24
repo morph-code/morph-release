@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.54",
-  "notes": "## v0.1.0-beta.54\n\n### 多助手协作与自动化\n- **任务正文 `@助手` 自动唤醒**：在任务回复、状态更新以及端侧 `morph task post` / `morph task reply` 正文中输入 `@助手名` 即可自动匹配并唤醒对应助手（支持带空格中英文名、跳过代码块与邮箱），未匹配到助手时返回轻量提示且不中断任务推进。\n- **协作轮次由硬阻断升级为稀疏软提示**：取消任务客座评论、`@提及` 跳转、连续助手改派及助手间私聊的静态轮次硬阻断，改为在整数倍里程碑处下发轻量软提示（其余轮次静默），由助手自主判断是否收口，不再因固定阈值卡死或强行交由人工接管。\n- **周期自动化离线不误杀**：外部电脑普通离线或休眠时，周期触发任务不再累加致命失败次数或自动停用；设备重连上线后自动恢复调度（仅设备被显式吊销时才标记失效）。\n\n### 桌面端与时间线体验\n- **清除云端任务裸轨迹刷屏**：修复已完成云端任务时间线出现原始工具调用记录刷屏的问题，统一收纳回折叠过程摘要条；同步修复完成态任务偶发不显示过程摘要的问题。\n- **主对话归档态多轮插话过程切片**：为过程摘要补齐标准时间戳，归档态与实时态一致地按用户在执行中途的每条插话将过程原位切片折叠展示。\n\n### 权限与边界加固\n- **外部助手静态环境授权上限校验**：收紧外部电脑助手的静态托管环境写侧与读侧授权边界，确保授权校验前后一致。\n",
+  "version": "0.1.0-beta.55",
+  "notes": "## v0.1.0-beta.55\n\n### 重点优化与修复\n- **大幅优化长会话切出与历史冷读性能（根治切换模型 97 秒超时）**：消除云端日志折叠与事件派生的二次复杂度退化（提速百倍以上），将切出外部 Harness 的全量历史补齐收敛为单趟只读查询（避免多页翻页风暴与写事务持连接超时），并补齐永久确定性复杂度与查询计划预算护栏（#1687）。\n- **单聊模型选择器在途切换体验优化**：模型切换期间按钮持续展示轻量加载态与「切换中…」，跨会话切换或重开弹窗保持防重，并发命中进行中状态时以中性提示收口（#1687）。\n- **过程摘要线协议瘦身与轨迹按需懒加载**：单轮消息与会话页线协议大幅压缩（76%–98%），终态任务不再无条件预拉取历史轨迹与附件载荷，展开工作过程时按需懒加载并写入客户端本地不可变缓存（#1683）。\n- **支持配置点击链接的默认打开浏览器**：在「设置 → 通用 → 打开链接」中新增桌面端配置项，动态列出本机已安装浏览器，支持在 Morph 内置浏览器、系统默认浏览器与指定浏览器之间按设备切换（#1684）。\n- **自托管内核与运维基线加固**：落地局域网自建 OpenAI 兼容模型接入、单 `morph.yaml` 属主同步与 PG 18 单二进制运行基础（#1685），修正 Beta PG 18 升级脚本的 FUSE 挂载检测（#1681）。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.54/Morph-0.1.0-beta.54-macos-aarch64.tar.gz",
-      "sha256": "683eb14dcc99eaaa498d6a89e6405df9b8fae3e1b67f93bb73d8d87a2f93bacb",
-      "size": 57616683,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.55/Morph-0.1.0-beta.55-macos-aarch64.tar.gz",
+      "sha256": "0b8e6998151e06cb4bd940bae0ebd6267f47f465bbfb9641e77abebf04dbdcb9",
+      "size": 57677845,
       "deltas": [
         {
-          "from": "0.1.0-beta.53",
-          "base": "80a815912a5ed8c9ea07d1c17002dab48d4a478d7010b31c45d26811eb8e8aff",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.54/Morph-0.1.0-beta.54-macos-aarch64.from-0.1.0-beta.53.patch",
-          "sha256": "62f8e3a8f73462d3adcc10aef911f9840886280cb6cb92502feaee5f77807ac3",
-          "size": 2964300,
-          "result": "f9ff0a8c6834a6e6b1bd1b9ff1d9c82265fdef71d149ed6f57075aa3498b83fc"
+          "from": "0.1.0-beta.54",
+          "base": "d9cd5bf653e92ae43882b0857a78a4077d3b8e8a836d96f0c19a749087f11b7c",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.55/Morph-0.1.0-beta.55-macos-aarch64.from-0.1.0-beta.54.patch",
+          "sha256": "4111d8f7df4d96f68da10acaf63a91198cfa3e7d6315ef4297a803d3f871e188",
+          "size": 12929118,
+          "result": "d22aa67eae46f7338b2ea84c40c828cd6ea7eb68e0d049d3c017f3ceb48d67c0"
         }
       ]
     }
