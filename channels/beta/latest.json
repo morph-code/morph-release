@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.57",
-  "notes": "## Morph v0.1.0-beta.57 更新说明\n\n- **主对话与任务时间线底层统一（#1696）**：\n  - 全站过程摘要升级为自包含多段 `ProcessSummary v2`，实时活跃态统一收口为单一 `scope.activity` 状态机与 `TurnEpoch` 单调归约，彻底根治终态后迟到刷新复活、计时漂移与读时回扫；\n  - 修复主对话发送消息后思考占位抢在用户气泡前闪现、或在自己消息落库后被误清的时序缺陷，同步消除多 Bot 群聊无点名误显占位问题。\n- **客户端设置页重构与全站中文字体修复（#1702）**：\n  - 设置页重组为「个人 / AI 与扩展 / 系统」3 大组 6 分区，新增设置项级搜索（`⌘F` / `/` 聚焦、`↑↓` 键盘选择、`Enter` 直达滚动并柔和短暂高亮）与完整分层 `Esc`；\n  - 开发者选项默认对打包态正式/自托管用户隐藏，支持在「存储与更新」5 连击版本号按需解锁；\n  - 修复 macOS 中文字体发粗发糊问题：全站所有窗口根容器启用 `antialiased`，并调整字体栈级联精准命中 `.SFNS` + `.PingFangUITextSC`。\n- **HTML 隔离预览宽画布自适应与原生捏合缩放（#1698）**：\n  - 固定宽度架构图与原型 HTML 自动按视口宽度等比缩放，避免右侧裁切与横向滚动条；仅在需要缩小时于右下角显示同心全圆角「适配 N% / 100%」切换胶囊，同时开启原生触控板双指捏合缩放，正常响应式页面零干预。\n- **活跃受监管子任务等待豁免（#1700）**：\n  - 云端 `Morph Cloud` 与外部第一方 Harness 共享只读判定，父任务派发活跃受监管直属子任务后正常结束回合不再被误报 `silent_turn_close` 阻塞（同时校验无待处理兄弟子任务，防止漏处理交稿/阻塞）。\n- **外部驱动与跨端稳定性强化（#1697、#1703）**：\n  - 修复 Pi 驱动将瞬时 HTTP 529 / `overloaded` 误归类为协议错误的问题，统一三端消息长度（Unicode 码点 / 字节）与 RFC3339 毫秒时间戳口径；\n  - 落地全仓写事务内 `brain_journal` 冷折叠守卫与静态 AST 尾部拼接守卫，并收敛 `CollaborationTools`、`Dispatches`、`VfsCalls` 等多处生产热路径写事务冷读与 `O(N²)` 列表拼接。\n",
+  "version": "0.1.0-beta.58",
+  "notes": "## Morph v0.1.0-beta.58 更新说明\n\n- **紧急修复与稳定性收口（#1709、#1710）**：\n  - 修复升级后旧本地 SQLite `v1` 过程摘要缓存导致切会话聊天记录消失、点击「看完整过程」触发请求死循环卡死以及过程展开区空白的问题；\n  - 根治外部 Harness 助手在群详情中错走云端历史、状态陈旧与并发全量读日志引发服务端 OOM 的问题，新增原生 OTP `ReadGuard`（单请求堆上限 + 并发舱壁 + Singleflight）并改为群详情逐助手去重渐进渲染；\n  - 修复受监管子任务由人类手动完成/取消或 `Bot → Human` 交回后漏唤醒父任务督工的缺陷（#1705）。\n- **切会话跟手提速与体验抛光（#1712、#1706）**：\n  - 客户端本地 SQLite 升级为常驻 WAL 读写分离连接池，配合切会话状态延迟落库与 `batch()` 渲染合批，显著降低切换聊天卡顿；\n  - 移除侧栏异常渐变着色器，恢复 macOS 原生均匀侧栏毛玻璃效果。\n- **多图原位输入与排版（#1701）**：\n  - 输入框粘贴或拖放图片直接以紧凑原子芯片插入光标所在位置，移除顶部重复附件条，并支持多图自适应网格气泡与更大本地媒体缓存。\n- **架构门禁与运维兜底（#1707、#1708、#1711）**：\n  - 完成 `Runtime.SessionTransition` 纯核与会话表写点表级门禁（ADR `#1686` 全线收官）；\n  - Beta 宿主机新增 cgroup 内存硬顶与 `1.5 GiB zram` 缓冲，上线 PostgreSQL 18 每 6 小时及发布前自动逻辑备份至独立私有 OSS 兜底。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.57/Morph-0.1.0-beta.57-macos-aarch64.tar.gz",
-      "sha256": "011f828b808610bd7ed10a9740196812b18b5ed71d95cc95ed4958404da32c9a",
-      "size": 57733954,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.58/Morph-0.1.0-beta.58-macos-aarch64.tar.gz",
+      "sha256": "325cd2f36157d19bbaea94f71dcfb27c3ebe15fbb964e094a870d8af75b93b08",
+      "size": 57812120,
       "deltas": [
         {
-          "from": "0.1.0-beta.56",
-          "base": "ec252ba6c9074f2db5c21a257e10b754c884a06aacf01ab0b7303f10102570f8",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.57/Morph-0.1.0-beta.57-macos-aarch64.from-0.1.0-beta.56.patch",
-          "sha256": "5d8b8e248a5b4abb0826a504c07246d7572ad6f7254ec237636b2dc6e6d80245",
-          "size": 2008571,
-          "result": "5e658c276c9f969c4748f2d06a4af6c2083c0c6b89e7b51693431a26b1bd0782"
+          "from": "0.1.0-beta.57",
+          "base": "3727c9d7ada2067128dbcebbee8a066f0bfd44d140de6e75472573a129661e72",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.58/Morph-0.1.0-beta.58-macos-aarch64.from-0.1.0-beta.57.patch",
+          "sha256": "a9cd73418a7d14804d9f85661617ed9d4211432271c33188e88e387a8aff6777",
+          "size": 5265115,
+          "result": "faffeea3c993669ea8023651bc571f4625bd134d3931117dbb9ea8f3c9d291f9"
         }
       ]
     }
