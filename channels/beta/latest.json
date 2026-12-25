@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.58",
-  "notes": "## Morph v0.1.0-beta.58 更新说明\n\n- **紧急修复与稳定性收口（#1709、#1710）**：\n  - 修复升级后旧本地 SQLite `v1` 过程摘要缓存导致切会话聊天记录消失、点击「看完整过程」触发请求死循环卡死以及过程展开区空白的问题；\n  - 根治外部 Harness 助手在群详情中错走云端历史、状态陈旧与并发全量读日志引发服务端 OOM 的问题，新增原生 OTP `ReadGuard`（单请求堆上限 + 并发舱壁 + Singleflight）并改为群详情逐助手去重渐进渲染；\n  - 修复受监管子任务由人类手动完成/取消或 `Bot → Human` 交回后漏唤醒父任务督工的缺陷（#1705）。\n- **切会话跟手提速与体验抛光（#1712、#1706）**：\n  - 客户端本地 SQLite 升级为常驻 WAL 读写分离连接池，配合切会话状态延迟落库与 `batch()` 渲染合批，显著降低切换聊天卡顿；\n  - 移除侧栏异常渐变着色器，恢复 macOS 原生均匀侧栏毛玻璃效果。\n- **多图原位输入与排版（#1701）**：\n  - 输入框粘贴或拖放图片直接以紧凑原子芯片插入光标所在位置，移除顶部重复附件条，并支持多图自适应网格气泡与更大本地媒体缓存。\n- **架构门禁与运维兜底（#1707、#1708、#1711）**：\n  - 完成 `Runtime.SessionTransition` 纯核与会话表写点表级门禁（ADR `#1686` 全线收官）；\n  - Beta 宿主机新增 cgroup 内存硬顶与 `1.5 GiB zram` 缓冲，上线 PostgreSQL 18 每 6 小时及发布前自动逻辑备份至独立私有 OSS 兜底。\n",
+  "version": "0.1.0-beta.59",
+  "notes": "Morph v0.1.0-beta.59 (build 59, macOS arm64)\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.58/Morph-0.1.0-beta.58-macos-aarch64.tar.gz",
-      "sha256": "325cd2f36157d19bbaea94f71dcfb27c3ebe15fbb964e094a870d8af75b93b08",
-      "size": 57812120,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.59/Morph-0.1.0-beta.59-macos-aarch64.tar.gz",
+      "sha256": "8caff4886c2de80e20152dc1d0b5883236e0e47a8243756a3685d3a3cc5bbe5e",
+      "size": 57825953,
       "deltas": [
         {
-          "from": "0.1.0-beta.57",
-          "base": "3727c9d7ada2067128dbcebbee8a066f0bfd44d140de6e75472573a129661e72",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.58/Morph-0.1.0-beta.58-macos-aarch64.from-0.1.0-beta.57.patch",
-          "sha256": "a9cd73418a7d14804d9f85661617ed9d4211432271c33188e88e387a8aff6777",
-          "size": 5265115,
-          "result": "faffeea3c993669ea8023651bc571f4625bd134d3931117dbb9ea8f3c9d291f9"
+          "from": "0.1.0-beta.58",
+          "base": "c9438778ff84b26f2e59487ec3148e55b74dc182f0350a07449408ab755dc5b0",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.59/Morph-0.1.0-beta.59-macos-aarch64.from-0.1.0-beta.58.patch",
+          "sha256": "2fe618e59fbf0b63d0cba24dd739ef476a7c5a39baf181a36bfd80bb10f3d9d6",
+          "size": 15270477,
+          "result": "dd7dcbeda99c3931f6c6418da461e0f7f54afcb5d3f927af5861a436f35e4192"
         }
       ]
     }
