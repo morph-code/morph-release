@@ -1,25 +1,25 @@
 {
   "name": "morph-computerd",
   "channel": "beta",
-  "version": "0.1.0-beta.60",
-  "build_version": "0.3.0+0.1.0-beta.60.3dd06e129",
-  "tag": "v0.1.0-beta.60",
-  "published_at": "2026-12-26T01:20:54.045Z",
+  "version": "0.1.0-beta.61",
+  "build_version": "0.3.0+0.1.0-beta.61.20204b3a9",
+  "tag": "v0.1.0-beta.61",
+  "published_at": "2026-12-26T14:19:27.077Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.60/morph-computerd-0.1.0-beta.60-linux-x86_64.tar.gz",
-      "sha256": "d80818037f3cfaf814c9ff6b8707f104faa52917a8b6c235e222ba61fc45a88b",
-      "size": 15389032
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.61/morph-computerd-0.1.0-beta.61-linux-x86_64.tar.gz",
+      "sha256": "4cd7b9cd13483f730660b15dee33ecde152b115101ba19b2b7a2b29f46cc03c8",
+      "size": 15384668
     },
     "linux-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.60/morph-computerd-0.1.0-beta.60-linux-aarch64.tar.gz",
-      "sha256": "c1cf8021b21b51266f3b11d3c074c32c09c2b8a6e192cb9105ce65dc1928f244",
-      "size": 14193518
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.61/morph-computerd-0.1.0-beta.61-linux-aarch64.tar.gz",
+      "sha256": "2a9e3d46ebd4376e16c818e5f617666444759f5ae110cf4937287e4a1b9cdd1f",
+      "size": 14182088
     },
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.60/morph-computerd-0.1.0-beta.60-macos-aarch64.tar.gz",
-      "sha256": "b03eb6adf9a0ad94a4701a1356169dd7f366331cc2f43e1e89d87400797db871",
-      "size": 13076209
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.61/morph-computerd-0.1.0-beta.61-macos-aarch64.tar.gz",
+      "sha256": "c17fadc350707cf69a3a2b3af8670c70df9a11a745e2e13b2571123e1b5ca85c",
+      "size": 13063787
     }
   }
 }
