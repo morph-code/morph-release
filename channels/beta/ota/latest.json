@@ -1,14 +1,25 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.40",
-  "notes": "Morph v0.1.0-beta.40 (OTA build 40)\n",
+  "version": "0.1.0-beta.64",
+  "notes": "Morph v0.1.0-beta.64 (OTA build 64)\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.40",
-    "build": 40,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.40-ota/Morph-0.1.0-beta.40.nshpkg",
-    "sha256": "632d232fd628b2653fae8d56b1c248fc3601bcd3839135b961dc5fcce50ed7c9",
-    "size": 6760912,
-    "minRuntime": "0.9.0"
+    "version": "0.1.0-beta.64",
+    "build": 64,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.64-ota/Morph-0.1.0-beta.64.nshpkg",
+    "sha256": "9ec10bc90f0053a5799293d2fbdec0e0e9e0dc9b1bbf04d1260f7139a47678c6",
+    "size": 8333687,
+    "minRuntime": "0.10.0",
+    "requires": {
+      "morph-native": {
+        "version": "0.1.0"
+      }
+    },
+    "parts": [
+      "crypto",
+      "editor",
+      "extra-share",
+      "rich-editor"
+    ]
   }
 }
