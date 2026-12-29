@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.69",
-  "notes": "Morph v0.1.0-beta.69 (build 69, macOS arm64)\n",
+  "version": "0.1.0-beta.70",
+  "notes": "## Morph v0.1.0-beta.70\n\n### 新能力与体验改进\n- **上下文水位指示器与工作区自动整理比例**（#1831）：在私聊与任务输入框共享挂载上下文水位微环与明细浮层（以模型有效窗口为分母），并在「设置 → AI 与扩展 → 模型」新增工作区自动整理触发比例配置（`70%` / `75%` / `80%` / `85%` / `关闭`）。\n- **回合空闲提示词推荐后端全栈就绪**（#1835）：上线 Brain 热前缀只读采样、五种执行端对称 `turn_origin` 落盘与 `prompt.suggestions` 实时易失帧协议（工作区默认关闭，为后续客户端推荐条做好后端底座）。\n\n### 问题修复\n- **Task 时间线内部来源隐藏收敛**（#1833）：修复外部子代理完成回执（`worker_completion`）等内部系统消息误渲染为人类消息气泡的问题，并收敛服务端单源隐藏集合与防回归门禁。\n- **右侧时间线大纲自动定位修复**（#1834）：修复时间线大纲浮层与刻度轨展开时停留在顶部而非自动居中定位当前激活轮次的问题，同时保护用户手动滚动不被抢占。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.69/Morph-0.1.0-beta.69-macos-aarch64.tar.gz",
-      "sha256": "d24b74a0bb15a889816540b1fabc96417a8e10b5564031db722cff76017ef36f",
-      "size": 59889941,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.70/Morph-0.1.0-beta.70-macos-aarch64.tar.gz",
+      "sha256": "4a8b1b2f6cfff9a11ec406d96c9ab9258b16d887d5ae3620ab096b155d4339a2",
+      "size": 59896246,
       "deltas": [
         {
-          "from": "0.1.0-beta.68",
-          "base": "458f9d082209025bc4956513e42be5c66041615a71d0954d20475e6d040e1be2",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.69/Morph-0.1.0-beta.69-macos-aarch64.from-0.1.0-beta.68.patch",
-          "sha256": "d27cd1d52cb06b94a539d53b596e7dbcdac6fe3f04304f7425fde6ddcdc4a67a",
-          "size": 8737061,
-          "result": "85f8643f6dddeb5346329706c3fbe4ea7571842b78eee19a50d213a30ef97474"
+          "from": "0.1.0-beta.69",
+          "base": "5a95ed09bfe7ba66e023e74237d8217930f00f7584937d7605435a4f6a589ea6",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.70/Morph-0.1.0-beta.70-macos-aarch64.from-0.1.0-beta.69.patch",
+          "sha256": "7ea161c33c622be4cad647a4beb69bd961f3890646d3b3873f7f11e9390844b4",
+          "size": 4889927,
+          "result": "fa5a276e485ed44d6e4c54dee10b8387a1bacd613608e5c6d9173d8381491118"
         }
       ]
     }
