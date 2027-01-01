@@ -1,20 +1,20 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.70",
-  "notes": "## Morph v0.1.0-beta.70\n\n### 新能力与体验改进\n- **上下文水位指示器与工作区自动整理比例**（#1831）：在私聊与任务输入框共享挂载上下文水位微环与明细浮层（以模型有效窗口为分母），并在「设置 → AI 与扩展 → 模型」新增工作区自动整理触发比例配置（`70%` / `75%` / `80%` / `85%` / `关闭`）。\n- **回合空闲提示词推荐后端全栈就绪**（#1835）：上线 Brain 热前缀只读采样、五种执行端对称 `turn_origin` 落盘与 `prompt.suggestions` 实时易失帧协议（工作区默认关闭，为后续客户端推荐条做好后端底座）。\n\n### 问题修复\n- **Task 时间线内部来源隐藏收敛**（#1833）：修复外部子代理完成回执（`worker_completion`）等内部系统消息误渲染为人类消息气泡的问题，并收敛服务端单源隐藏集合与防回归门禁。\n- **右侧时间线大纲自动定位修复**（#1834）：修复时间线大纲浮层与刻度轨展开时停留在顶部而非自动居中定位当前激活轮次的问题，同时保护用户手动滚动不被抢占。\n",
+  "version": "0.1.0-beta.71",
+  "notes": "## Morph v0.1.0-beta.71\n\n### 重点更新\n\n- **客户端引擎升级与原生层瘦身**\n  - 升级桌面端运行引擎至 NSH `0.12.0`（保留上游 `#8547` 120Hz `<List>` 修复），修复右键菜单、输入选区与跨年日期显示细节；\n  - 将客户端同步与协议状态机完整收敛至纯 TypeScript，移除 `morph-native` 2.1 万余行冗余 Rust 协议代码，保持本地 SQLite 缓存与原生设备能力零退化；\n  - 新增输入栏底部上下文状态栏（`ComposerContextBar`）与按目标节点收窄的模型选择器，支持 `expected_node` 并发守卫与节点一键直切。\n- **工作区、设备协作与执行可靠性**\n  - 支持 Space 1:N 多群聊关联与空间范围工作目录（`working_folders`）、动态 `resolved_cwd` 与只读 Git 安全内核（`device_fs::git`）；\n  - 外部 Harness 落地满槽事件驱动有界唤醒与端侧空闲驱逐状态同步，避免满槽时盲退失败或无限阻塞；\n  - 落地人机接力后端状态机与浏览器敏感页人类票据隐私保护全链路，修复 P2P/UDS 人类票据鉴权与设备版本快照单调合并；\n  - 修复 Cloud Brain 上下文压缩、跨 Scope 并发唤醒与污点传递、外部渠道 `<morph:send>` 契约对等与满槽 `/clear` 路由、Rust Harness 工具内核多项稳定性问题。\n- **升级平滑与部署安全**\n  - 内置 `v0.1.0-beta.70` 升级窗口临时兼容层（支持旧客户端与 `morph-computerd 0.3.0` 平滑在线升级）；\n  - 强化 Beta 服务端迁移前自动停服维护窗与 PG18 → OSS 预部署备份保护。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.70/Morph-0.1.0-beta.70-macos-aarch64.tar.gz",
-      "sha256": "4a8b1b2f6cfff9a11ec406d96c9ab9258b16d887d5ae3620ab096b155d4339a2",
-      "size": 59896246,
+      "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.71/Morph-0.1.0-beta.71-macos-aarch64.tar.gz",
+      "sha256": "34281d339b056b8b86e4841c2df9c6dc8f9ac86f286376746b87c5a4af679420",
+      "size": 60797521,
       "deltas": [
         {
-          "from": "0.1.0-beta.69",
-          "base": "5a95ed09bfe7ba66e023e74237d8217930f00f7584937d7605435a4f6a589ea6",
-          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.70/Morph-0.1.0-beta.70-macos-aarch64.from-0.1.0-beta.69.patch",
-          "sha256": "7ea161c33c622be4cad647a4beb69bd961f3890646d3b3873f7f11e9390844b4",
-          "size": 4889927,
-          "result": "fa5a276e485ed44d6e4c54dee10b8387a1bacd613608e5c6d9173d8381491118"
+          "from": "0.1.0-beta.70",
+          "base": "cc055b218d9a44c097d9b028e0fa7d1262492af05c746d510ff85df3da63bc30",
+          "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.71/Morph-0.1.0-beta.71-macos-aarch64.from-0.1.0-beta.70.patch",
+          "sha256": "2f407d0e4997bbc5c6b59025d96a16a1af993aaaaa49d594b5401fd560ba5921",
+          "size": 23709462,
+          "result": "9cade004fdce2a1cb2578004593ce3afbbefb3f454ca87ec448fee44f798b7d2"
         }
       ]
     }
