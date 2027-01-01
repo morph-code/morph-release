@@ -1,15 +1,15 @@
 {
   "id": "com.morph.client",
-  "version": "0.1.0-beta.64",
-  "notes": "Morph v0.1.0-beta.64 (OTA build 64)\n",
+  "version": "0.1.0-beta.72",
+  "notes": "## v0.1.0-beta.72（纯客户端轻量 OTA 热更新）\n\n本版本为纯前端热更新包（零服务端重启、零原生二进制改动），集中修复 `v0.1.0-beta.71` 真机实测反馈的视觉色差、布局挤压与高频交互缺陷：\n\n### 视觉色差与材质统一\n- **零色度液态玻璃与浮层统一**：全部液态玻璃与交互洗色令牌零色度化，彻底消除 macOS 26 下 `⌘K` QuickSwitcher、弹窗与浮层发黄（`#FAF0E0` 杏黄偏色）及页脚双材质割裂；对齐 `QuickSwitcher` 群聊组合头像与语义未读徽标。\n- **侧栏与设置顶栏无缝一体**：移除侧栏与设置左栏 44px 顶栏硬编码 `bg-canvas` 白条断层，统一设置左栏搜索框为侧栏半透明输入样式。\n- **复合行悬停与状态点融色**：新增 `RowButton chrome=\"none\"` 并固化静态边界门禁，彻底消除侧栏等 14 处复合行嵌套悬停三段灰；同步修复头像切口亮环与静止在线绿点噪音。\n\n### 布局与高频交互修复\n- **1000pt 窗口三栏共存与侧栏展开**：优先压缩右侧伴随栏至 `340pt`（`240 + 420 + 340 = 1000pt`）避免强制收起左侧栏；修复自动图标轨下 `[◧]` 按钮失效问题，并动态夹紧窄伴随栏底栏目录宽度避免挤没「运行在」。\n- **执行过程步骤原地展开优先**：修复任务与对话过程步骤（`WorkLogEntry` / `ProcessStep`）点击被劫持跳转右侧二级栏的问题——内存已有详情时优先原地展开/收起（并补齐输出一键复制钮），展开区底部按需提供「在侧栏查看完整记录」次级入口。\n- **节点浮层锚定稳定与跨会话守卫**：将浮层触发器抽离为独立响应式组件并固化 `no-dynamic-overlay-trigger-call` 门禁，彻底修复助手思考心跳刷新时节点 Popover 飞向 `(0, 0)` 盖住红绿灯的问题；同时补齐稳定挂载下跨会话/跨账号状态自动复位与旧排队 Toast「立即中断并切换」fail-closed 身份校验。\n- **`@` 提及与任务引用列表零跳变**：移除 `@` 选择列表悬停/高亮改行高的动态微展开，删除行级 `onMouseLeave` 消除跨行 2px 缝隙回弹。\n",
   "platforms": {},
   "package": {
-    "version": "0.1.0-beta.64",
-    "build": 64,
-    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.64-ota/Morph-0.1.0-beta.64.nshpkg",
-    "sha256": "9ec10bc90f0053a5799293d2fbdec0e0e9e0dc9b1bbf04d1260f7139a47678c6",
-    "size": 8333687,
-    "minRuntime": "0.10.0",
+    "version": "0.1.0-beta.72",
+    "build": 72,
+    "url": "https://github.com/morph-code/morph-release/releases/download/v0.1.0-beta.72-ota/Morph-0.1.0-beta.72.nshpkg",
+    "sha256": "6fea302f1e11903627b23910d1df05376e321fd41665f3961bb8913ad27b4e99",
+    "size": 3230777,
+    "minRuntime": "0.12.0",
     "requires": {
       "morph-native": {
         "version": "0.1.0"
